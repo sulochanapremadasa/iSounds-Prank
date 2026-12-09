@@ -16,9 +16,12 @@ struct SoundsListView: View {
     
     @State private var showPaywall = false
     @State private var recordingSound: SoundItem?
+    /// Clip whose More Options screen is pushed.
+    @State private var optionsSound: SoundItem?
+    private let timerManager = SoundTimerManager.shared
     
     var body: some View {
-        NavigationView{
+        NavigationStack{
             ZStack{
                 Color("AppBackground")
                     .ignoresSafeArea()
@@ -67,6 +70,8 @@ struct SoundsListView: View {
                         }
                         .padding(.horizontal)
                         
+                        TimerStatusBanner(viewModel: viewModel)
+                            .padding(.horizontal)
                         
                         HStack {
                             Text("SOUNDS COLLECTION")
@@ -104,6 +109,10 @@ struct SoundsListView: View {
                                         sound: sound,
                                         isPlaying: viewModel.currentlyPlayingID == sound.id,
                                         isLocked: !isAccessible,
+                                        onOpenOptions: {
+                                            // Open for every clip and every user; the actions inside keep their own access rules.
+                                            optionsSound = sound
+                                        },
                                         onRecordTapped: {
                                             if isAccessible {
                                                 viewModel.stopPlayback()
@@ -154,10 +163,18 @@ struct SoundsListView: View {
             .fullScreenCover(item: $recordingSound) { sound in
                 RecordFlowView(sound: sound)
             }
+            .navigationDestination(item: $optionsSound) { sound in
+                MoreOptionsView(sound: sound, viewModel: viewModel)
+            }
             .onAppear {
                 if !proManager.isProUser {
                     interstitial.load()
                 }
+                // A notification tap can request playback before this view exists (cold launch).
+                handleTimerPlaybackRequest()
+            }
+            .onChange(of: timerManager.playbackRequest) { _, _ in
+                handleTimerPlaybackRequest()
             }
             .onScrollGeometryChange(for: Bool.self) { geometry in
                 // Calculate if content height minus the top offset matches the visible bounds
@@ -175,16 +192,71 @@ struct SoundsListView: View {
             }
         }
     }
+    
+    /// Starts the clip of a timer that just finished. Playing replaces whatever is already playing.
+    private func handleTimerPlaybackRequest() {
+        guard let request = timerManager.playbackRequest else { return }
+        timerManager.consumePlaybackRequest()
+        guard let sound = viewModel.sound(forKey: request.soundKey) else { return }
+        viewModel.startPlayback(for: sound, loops: request.mode == .loop)
+    }
 }
 
 struct SoundRowView: View {
     let sound: SoundItem
     let isPlaying: Bool
     let isLocked: Bool
+    let onOpenOptions: () -> Void
     let onRecordTapped: () -> Void
     let onPlayTapped: () -> Void
     
     var body: some View {
+        HStack(spacing: 16) {
+            // Icon, name and duration form one tap target that opens More Options.
+            // The Record and Play buttons below are siblings (not nested), so each keeps its own tap area.
+            Button(action: onOpenOptions) {
+                HStack(spacing: 16) {
+                    rowInfo
+                    Spacer(minLength: 0)
+                }
+                .contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("\(sound.name), \(sound.duration)")
+            .accessibilityHint("Opens more options")
+
+            // Record & Share button (left of the play button)
+            Button(action: onRecordTapped) {
+                Image("RecordAndShare")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 44, height: 44)
+                    .opacity(isLocked ? 0.5 : 1.0)
+            }
+            .accessibilityLabel("Record and Share")
+
+            Button(action: onPlayTapped) {
+                ZStack {
+                    Circle()
+                        .fill(isLocked ? Color("AppSecondaryText").opacity(0.15) : Color("AppAccent").opacity(0.2))
+                        .frame(width: 44, height: 44)
+                    
+                    Image(systemName: isLocked ? "lock.fill" : (isPlaying ? "pause.fill" : "play.fill"))
+                        .foregroundColor(isLocked ? Color("AppSecondaryText") : Color("AppAccent"))
+                        .font(.body)
+                }
+            }
+            .accessibilityLabel(isLocked ? "Locked, upgrade to play" : (isPlaying ? "Stop" : "Play"))
+        }
+        .padding(14)
+        .background(
+            RoundedRectangle(cornerRadius: 20, style: .continuous)
+                .fill(Color("CardBackground")) // Adapts automatically to Light/Dark mode
+        )
+    }
+    
+    /// Icon tile, name and duration.
+    private var rowInfo: some View {
         HStack(spacing: 16) {
             ZStack {
                 RoundedRectangle(cornerRadius: 16, style: .continuous)
@@ -218,36 +290,7 @@ struct SoundRowView: View {
                     .font(.subheadline)
                     .foregroundColor(isLocked ? Color("AppSecondaryText").opacity(0.80) : Color("AppSecondaryText"))
             }
-
-            Spacer()
-
-            // Record & Share button (left of the play button)
-            Button(action: onRecordTapped) {
-                Image("RecordAndShare")
-                    .resizable()
-                    .scaledToFit()
-                    .frame(width: 44, height: 44)
-                    .opacity(isLocked ? 0.5 : 1.0)
-            }
-            .accessibilityLabel("Record and Share")
-
-            Button(action: onPlayTapped) {
-                ZStack {
-                    Circle()
-                        .fill(isLocked ? Color("AppSecondaryText").opacity(0.15) : Color("AppAccent").opacity(0.2))
-                        .frame(width: 44, height: 44)
-                    
-                    Image(systemName: isLocked ? "lock.fill" : (isPlaying ? "pause.fill" : "play.fill"))
-                        .foregroundColor(isLocked ? Color("AppSecondaryText") : Color("AppAccent"))
-                        .font(.body)
-                }
-            }
         }
-        .padding(14)
-        .background(
-            RoundedRectangle(cornerRadius: 20, style: .continuous)
-                .fill(Color("CardBackground")) // Adapts automatically to Light/Dark mode
-        )
     }
 }
 

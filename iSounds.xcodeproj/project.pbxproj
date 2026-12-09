@@ -13,126 +13,134 @@
 		48443E90309C598900D5B5C7 /* applause-audience-light.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48443E6F309C598900D5B5C7 /* applause-audience-light.wav */; };
 		48443E94309C598900D5B5C7 /* notification-bell.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48443E7E309C598900D5B5C7 /* notification-bell.wav */; };
 		48443E95309C598900D5B5C7 /* pouring-water-in-a-glass.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48443E82309C598900D5B5C7 /* pouring-water-in-a-glass.wav */; };
-		48443E96309C598900D5B5C7 /* ahhh-male.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 48443E6E309C598900D5B5C7 /* ahhh-male.mp3 */; };
-		48443E97309C598900D5B5C7 /* woo-teenage-girl-say.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 48443E8B309C598900D5B5C7 /* woo-teenage-girl-say.mp3 */; };
 		48443E99309C598900D5B5C7 /* water-bubble.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48443E88309C598900D5B5C7 /* water-bubble.wav */; };
 		48443E9A309C598900D5B5C7 /* pouring-soda-in-a-glass.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48443E80309C598900D5B5C7 /* pouring-soda-in-a-glass.wav */; };
 		48443E9B309C598900D5B5C7 /* golf-ball-bouncing.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48443E7B309C598900D5B5C7 /* golf-ball-bouncing.wav */; };
 		48443E9E309C598900D5B5C7 /* water-bathroom-sink-running.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48443E87309C598900D5B5C7 /* water-bathroom-sink-running.wav */; };
 		48443E9F309C598900D5B5C7 /* yawn-man-stretches.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48443E8D309C598900D5B5C7 /* yawn-man-stretches.wav */; };
-		48443EA5309C598900D5B5C7 /* burp.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 48443E70309C598900D5B5C7 /* burp.mp3 */; };
-		48443EA6309C598900D5B5C7 /* cat-meow.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 48443E74309C598900D5B5C7 /* cat-meow.mp3 */; };
 		48443EA9309C598900D5B5C7 /* sneeze-young-woman.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48443E86309C598900D5B5C7 /* sneeze-young-woman.wav */; };
 		48443EAA309C598900D5B5C7 /* laugh-crowd.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48443E7D309C598900D5B5C7 /* laugh-crowd.wav */; };
 		48443EAB309C598900D5B5C7 /* saying-no-no-no-cartoon-girl.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48443E83309C598900D5B5C7 /* saying-no-no-no-cartoon-girl.wav */; };
-		48443EAC309C598900D5B5C7 /* fart-in-concert-hall.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 48443E79309C598900D5B5C7 /* fart-in-concert-hall.mp3 */; };
-		48443EAE309C598900D5B5C7 /* burp-fast.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 48443E71309C598900D5B5C7 /* burp-fast.mp3 */; };
 		48443EAF309C598900D5B5C7 /* sneeze-little-baby.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48443E84309C598900D5B5C7 /* sneeze-little-baby.wav */; };
 		48443EC0309CE41700D5B5C7 /* police-siren-us-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48443EBE309CE41700D5B5C7 /* police-siren-us-free.wav */; };
 		48443EC1309CE41700D5B5C7 /* clown-horn-at-circus-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48443EB9309CE41700D5B5C7 /* clown-horn-at-circus-free.wav */; };
 		48443EC2309CE41700D5B5C7 /* explosion-in-battle-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48443EBA309CE41700D5B5C7 /* explosion-in-battle-free.wav */; };
-		48443EC3309CE41700D5B5C7 /* ahh-male-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 48443EB6309CE41700D5B5C7 /* ahh-male-free.mp3 */; };
 		48443EC4309CE41700D5B5C7 /* fart-cartoon-fail-blow-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48443EBB309CE41700D5B5C7 /* fart-cartoon-fail-blow-free.wav */; };
-		48443EC5309CE41700D5B5C7 /* burp-nice-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 48443EB7309CE41700D5B5C7 /* burp-nice-free.mp3 */; };
-		48443EC6309CE41700D5B5C7 /* fart-light-raspy-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 48443EBC309CE41700D5B5C7 /* fart-light-raspy-free.mp3 */; };
 		48443EC7309CE41700D5B5C7 /* laugh-cartoon-voice-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48443EBD309CE41700D5B5C7 /* laugh-cartoon-voice-free.wav */; };
 		48443EC8309CE41700D5B5C7 /* cat-cartoon-kitty-meow-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48443EB8309CE41700D5B5C7 /* cat-cartoon-kitty-meow-free.wav */; };
-		48443ECA309CEBF100D5B5C7 /* drink-slurp-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 48443EC9309CEBF100D5B5C7 /* drink-slurp-free.mp3 */; };
 		48443ECC309D0B6600D5B5C7 /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 48443ECB309D0B6600D5B5C7 /* Launch Screen.storyboard */; };
+		4857ECE230C9039E001F0197 /* cock-rooster-cry.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4857ECD630C9039E001F0197 /* cock-rooster-cry.wav */; };
+		4857ECE330C9039E001F0197 /* dog-barking-distant.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4857ECDB30C9039E001F0197 /* dog-barking-distant.wav */; };
+		4857ECE430C9039E001F0197 /* cock-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4857ECD530C9039E001F0197 /* cock-free.wav */; };
+		4857ECE530C9039E001F0197 /* cock-wings-of-freedom.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4857ECD730C9039E001F0197 /* cock-wings-of-freedom.wav */; };
+		4857ECE630C9039E001F0197 /* dog-bark-angry.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4857ECD830C9039E001F0197 /* dog-bark-angry.wav */; };
+		4857ECE730C9039E001F0197 /* dog-bark-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4857ECD930C9039E001F0197 /* dog-bark-free.wav */; };
+		4857ECE830C9039E001F0197 /* glass-shattering.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4857ECE130C9039E001F0197 /* glass-shattering.wav */; };
+		4857ECE930C9039E001F0197 /* duck-quacking.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4857ECDD30C9039E001F0197 /* duck-quacking.wav */; };
+		4857ECEA30C9039E001F0197 /* glass-blast.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4857ECDE30C9039E001F0197 /* glass-blast.wav */; };
+		4857ECEB30C9039E001F0197 /* glass-breaking-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4857ECE030C9039E001F0197 /* glass-breaking-free.wav */; };
+		4857ECEC30C9039E001F0197 /* glass-break.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4857ECDF30C9039E001F0197 /* glass-break.wav */; };
+		4857ECED30C9039E001F0197 /* dog-bark-twice.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4857ECDA30C9039E001F0197 /* dog-bark-twice.wav */; };
+		4857ECEE30C9039E001F0197 /* duck-quack-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4857ECDC30C9039E001F0197 /* duck-quack-free.wav */; };
 		4857FC36309DD8AE00535633 /* sneeze-sick-man-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC32309DD8AE00535633 /* sneeze-sick-man-free.wav */; };
-		4857FC37309DD8AE00535633 /* woo-community-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC34309DD8AE00535633 /* woo-community-free.mp3 */; };
 		4857FC38309DD8AE00535633 /* yawn-man-heavily-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC35309DD8AE00535633 /* yawn-man-heavily-free.wav */; };
 		4857FC39309DD8AE00535633 /* water-sip-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC33309DD8AE00535633 /* water-sip-free.wav */; };
 		4857FC3A309DD8AE00535633 /* pouring-water-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC31309DD8AE00535633 /* pouring-water-free.wav */; };
-		4857FC7C309DD8D200535633 /* lick.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC60309DD8D200535633 /* lick.mp3 */; };
-		4857FC7D309DD8D200535633 /* whistle-police.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC77309DD8D200535633 /* whistle-police.mp3 */; };
-		4857FC7E309DD8D200535633 /* hiccup-male-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC55309DD8D200535633 /* hiccup-male-free.mp3 */; };
-		4857FC7F309DD8D200535633 /* laugh-funny-men.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC5B309DD8D200535633 /* laugh-funny-men.mp3 */; };
-		4857FC80309DD8D200535633 /* horn-air.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC56309DD8D200535633 /* horn-air.mp3 */; };
-		4857FC81309DD8D200535633 /* funny-putri-lucu.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC51309DD8D200535633 /* funny-putri-lucu.mp3 */; };
-		4857FC82309DD8D200535633 /* cough-women.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC47309DD8D200535633 /* cough-women.mp3 */; };
-		4857FC83309DD8D200535633 /* sneeze-teen-girl.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC6E309DD8D200535633 /* sneeze-teen-girl.mp3 */; };
-		4857FC84309DD8D200535633 /* yawn-boaring-man.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC79309DD8D200535633 /* yawn-boaring-man.mp3 */; };
-		4857FC85309DD8D200535633 /* cow-mooing.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC49309DD8D200535633 /* cow-mooing.mp3 */; };
-		4857FC86309DD8D200535633 /* pop-bubble.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC65309DD8D200535633 /* pop-bubble.mp3 */; };
-		4857FC87309DD8D200535633 /* snore-two-times.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC73309DD8D200535633 /* snore-two-times.mp3 */; };
-		4857FC88309DD8D200535633 /* fart-funny-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC4C309DD8D200535633 /* fart-funny-free.mp3 */; };
-		4857FC89309DD8D200535633 /* scream-man-in-pain-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC6A309DD8D200535633 /* scream-man-in-pain-free.mp3 */; };
-		4857FC8A309DD8D200535633 /* whistle.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC76309DD8D200535633 /* whistle.mp3 */; };
-		4857FC8B309DD8D200535633 /* snore-man-deep.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC70309DD8D200535633 /* snore-man-deep.mp3 */; };
-		4857FC8C309DD8D200535633 /* ahh-girl-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC3B309DD8D200535633 /* ahh-girl-free.mp3 */; };
-		4857FC8D309DD8D200535633 /* damn-it.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC4A309DD8D200535633 /* damn-it.mp3 */; };
-		4857FC8E309DD8D200535633 /* oh-shit.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC62309DD8D200535633 /* oh-shit.mp3 */; };
-		4857FC8F309DD8D200535633 /* gaming-alert.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC52309DD8D200535633 /* gaming-alert.mp3 */; };
-		4857FC90309DD8D200535633 /* burp-man-gross.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC41309DD8D200535633 /* burp-man-gross.mp3 */; };
-		4857FC91309DD8D200535633 /* laugh-sooo-funny.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC5E309DD8D200535633 /* laugh-sooo-funny.mp3 */; };
-		4857FC92309DD8D200535633 /* yawn-long-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC7A309DD8D200535633 /* yawn-long-free.mp3 */; };
-		4857FC93309DD8D200535633 /* stomach-growl.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC74309DD8D200535633 /* stomach-growl.mp3 */; };
-		4857FC94309DD8D200535633 /* sneeze-girl-twice.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC6C309DD8D200535633 /* sneeze-girl-twice.mp3 */; };
-		4857FC95309DD8D200535633 /* ring-telephone.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC69309DD8D200535633 /* ring-telephone.mp3 */; };
-		4857FC96309DD8D200535633 /* brush-teeth.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC3D309DD8D200535633 /* brush-teeth.mp3 */; };
-		4857FC97309DD8D200535633 /* cough-man.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC43309DD8D200535633 /* cough-man.mp3 */; };
-		4857FC98309DD8D200535633 /* funny-minion.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC50309DD8D200535633 /* funny-minion.mp3 */; };
-		4857FC99309DD8D200535633 /* horn-cargo-ship.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC58309DD8D200535633 /* horn-cargo-ship.mp3 */; };
-		4857FC9A309DD8D200535633 /* burp-deeper.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC3F309DD8D200535633 /* burp-deeper.mp3 */; };
-		4857FC9B309DD8D200535633 /* laugh-mischievous.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC5D309DD8D200535633 /* laugh-mischievous.mp3 */; };
-		4857FC9C309DD8D200535633 /* woooooaah-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC78309DD8D200535633 /* woooooaah-free.mp3 */; };
-		4857FC9D309DD8D200535633 /* snore-man-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC71309DD8D200535633 /* snore-man-free.mp3 */; };
-		4857FC9E309DD8D200535633 /* fart-loud.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC4D309DD8D200535633 /* fart-loud.mp3 */; };
-		4857FC9F309DD8D200535633 /* sneeze-loud-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC6D309DD8D200535633 /* sneeze-loud-free.mp3 */; };
-		4857FCA0309DD8D200535633 /* pop.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC64309DD8D200535633 /* pop.mp3 */; };
-		4857FCA1309DD8D200535633 /* ring-rotary-phone.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC68309DD8D200535633 /* ring-rotary-phone.mp3 */; };
-		4857FCA2309DD8D200535633 /* snore-man-funny.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC72309DD8D200535633 /* snore-man-funny.mp3 */; };
-		4857FCA3309DD8D200535633 /* funny-fail.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC4F309DD8D200535633 /* funny-fail.mp3 */; };
-		4857FCA4309DD8D200535633 /* gargle-then-spit.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC53309DD8D200535633 /* gargle-then-spit.mp3 */; };
-		4857FCA5309DD8D200535633 /* stomach-growl-cartoon.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC75309DD8D200535633 /* stomach-growl-cartoon.mp3 */; };
-		4857FCA6309DD8D200535633 /* pop-wow.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC66309DD8D200535633 /* pop-wow.mp3 */; };
-		4857FCA7309DD8D200535633 /* ring-cellphone.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC67309DD8D200535633 /* ring-cellphone.mp3 */; };
-		4857FCA8309DD8D200535633 /* ahh-girl-nonstop.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC3C309DD8D200535633 /* ahh-girl-nonstop.mp3 */; };
-		4857FCA9309DD8D200535633 /* cough-man-deep.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC44309DD8D200535633 /* cough-man-deep.mp3 */; };
-		4857FCAA309DD8D200535633 /* yawn-male.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC7B309DD8D200535633 /* yawn-male.mp3 */; };
-		4857FCAB309DD8D200535633 /* laugh-girl-soft-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC5C309DD8D200535633 /* laugh-girl-soft-free.mp3 */; };
-		4857FCAC309DD8D200535633 /* pig-grunt.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC63309DD8D200535633 /* pig-grunt.mp3 */; };
-		4857FCAD309DD8D200535633 /* coughy-angry-women.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC48309DD8D200535633 /* coughy-angry-women.mp3 */; };
-		4857FCAE309DD8D200535633 /* duck-quack.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC4B309DD8D200535633 /* duck-quack.mp3 */; };
-		4857FCAF309DD8D200535633 /* scream-shock.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC6B309DD8D200535633 /* scream-shock.mp3 */; };
-		4857FCB0309DD8D200535633 /* cough-sickness-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC45309DD8D200535633 /* cough-sickness-free.mp3 */; };
-		4857FCB1309DD8D200535633 /* burp-girl-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC40309DD8D200535633 /* burp-girl-free.mp3 */; };
-		4857FCB2309DD8D200535633 /* horn-vintage-car.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC59309DD8D200535633 /* horn-vintage-car.mp3 */; };
-		4857FCB3309DD8D200535633 /* brush-teeth-tongue-cleaning.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC3E309DD8D200535633 /* brush-teeth-tongue-cleaning.mp3 */; };
-		4857FCB4309DD8D200535633 /* laugh-evil-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC5A309DD8D200535633 /* laugh-evil-free.mp3 */; };
-		4857FCB5309DD8D200535633 /* laugh-witch.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC5F309DD8D200535633 /* laugh-witch.mp3 */; };
-		4857FCB6309DD8D200535633 /* lick-lolipop.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC61309DD8D200535633 /* lick-lolipop.mp3 */; };
-		4857FCB7309DD8D200535633 /* fart-wet-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC4E309DD8D200535633 /* fart-wet-free.mp3 */; };
-		4857FCB8309DD8D200535633 /* burp-women.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC42309DD8D200535633 /* burp-women.mp3 */; };
-		4857FCB9309DD8D200535633 /* horn-car-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC57309DD8D200535633 /* horn-car-free.mp3 */; };
-		4857FCBA309DD8D200535633 /* gargle-water-throat.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC54309DD8D200535633 /* gargle-water-throat.mp3 */; };
-		4857FCBB309DD8D200535633 /* snore-man-blowing-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC6F309DD8D200535633 /* snore-man-blowing-free.mp3 */; };
-		4857FCBC309DD8D200535633 /* cough-vomit.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4857FC46309DD8D200535633 /* cough-vomit.mp3 */; };
-		485916A630A706EC00A5B0D1 /* ahh-screaming-girl-long.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 485916A530A706EC00A5B0D1 /* ahh-screaming-girl-long.mp3 */; };
-		4874E8E430B8A6EF00B757E1 /* happy-birthday-to-you-female-free.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4874E8E230B8A6EF00B757E1 /* happy-birthday-to-you-female-free.m4a */; };
-		4874E8E530B8A6EF00B757E1 /* happy-birthday-ukulel.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4874E8E330B8A6EF00B757E1 /* happy-birthday-ukulel.m4a */; };
-		4874E8E630B8A6EF00B757E1 /* ghost-screaming.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4874E8DF30B8A6EF00B757E1 /* ghost-screaming.mp3 */; };
-		4874E8E730B8A6EF00B757E1 /* ghost-scary-scream.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4874E8DE30B8A6EF00B757E1 /* ghost-scary-scream.mp3 */; };
-		4874E8E830B8A6EF00B757E1 /* happy-birthday-guitar.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4874E8E130B8A6EF00B757E1 /* happy-birthday-guitar.mp3 */; };
-		4874E8E930B8A6EF00B757E1 /* ghostly-wail-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4874E8E030B8A6EF00B757E1 /* ghostly-wail-free.mp3 */; };
-		4874E8EB30B8A6EF00B757E1 /* ghost-creepy-ghost-free.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4874E8DC30B8A6EF00B757E1 /* ghost-creepy-ghost-free.mp3 */; };
-		4874E8EC30B8A6EF00B757E1 /* doorbell-electronic-free.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4874E8DA30B8A6EF00B757E1 /* doorbell-electronic-free.m4a */; };
-		4874E8ED30B8A6EF00B757E1 /* doorbell-free.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4874E8DB30B8A6EF00B757E1 /* doorbell-free.m4a */; };
-		4874E8EE30B8A6EF00B757E1 /* doorbell-ding-dong.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4874E8D930B8A6EF00B757E1 /* doorbell-ding-dong.m4a */; };
-		4874E8EF30B8A6EF00B757E1 /* ghost-halloween.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4874E8DD30B8A6EF00B757E1 /* ghost-halloween.mp3 */; };
-		4874E8F330B8AC7500B757E1 /* doorbell-vintage.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4874E8F230B8AC7500B757E1 /* doorbell-vintage.m4a */; };
+		48B2004030C7E0C300D00EC6 /* laugh-sooo-funny.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2002030C7E0C300D00EC6 /* laugh-sooo-funny.wav */; };
+		48B2004130C7E0C300D00EC6 /* ahh-girl-nonstop.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFE830C7E0C300D00EC6 /* ahh-girl-nonstop.wav */; };
+		48B2004230C7E0C300D00EC6 /* doorbell-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2000030C7E0C300D00EC6 /* doorbell-free.wav */; };
+		48B2004330C7E0C300D00EC6 /* ghostly-wail-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2001330C7E0C300D00EC6 /* ghostly-wail-free.wav */; };
+		48B2004430C7E0C300D00EC6 /* funny-putri-lucu.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2000B30C7E0C300D00EC6 /* funny-putri-lucu.wav */; };
+		48B2004530C7E0C300D00EC6 /* burp-nice-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFF330C7E0C300D00EC6 /* burp-nice-free.wav */; };
+		48B2004630C7E0C300D00EC6 /* ghost-creepy-ghost-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2000F30C7E0C300D00EC6 /* ghost-creepy-ghost-free.wav */; };
+		48B2004730C7E0C300D00EC6 /* horn-cargo-ship.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2001A30C7E0C300D00EC6 /* horn-cargo-ship.wav */; };
+		48B2004830C7E0C300D00EC6 /* oh-shit.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2002430C7E0C300D00EC6 /* oh-shit.wav */; };
+		48B2004930C7E0C300D00EC6 /* brush-teeth-tongue-cleaning.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFED30C7E0C300D00EC6 /* brush-teeth-tongue-cleaning.wav */; };
+		48B2004A30C7E0C300D00EC6 /* ahh-male-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFE930C7E0C300D00EC6 /* ahh-male-free.wav */; };
+		48B2004B30C7E0C300D00EC6 /* pop.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2002630C7E0C300D00EC6 /* pop.wav */; };
+		48B2004C30C7E0C300D00EC6 /* fart-funny-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2000430C7E0C300D00EC6 /* fart-funny-free.wav */; };
+		48B2004D30C7E0C300D00EC6 /* doorbell-electronic-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFFF30C7E0C300D00EC6 /* doorbell-electronic-free.wav */; };
+		48B2004E30C7E0C300D00EC6 /* pop-bubble.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2002730C7E0C300D00EC6 /* pop-bubble.wav */; };
+		48B2004F30C7E0C300D00EC6 /* snore-man-blowing-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2003130C7E0C300D00EC6 /* snore-man-blowing-free.wav */; };
+		48B2005030C7E0C300D00EC6 /* pop-wow.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2002830C7E0C300D00EC6 /* pop-wow.wav */; };
+		48B2005130C7E0C300D00EC6 /* snore-man-deep.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2003230C7E0C300D00EC6 /* snore-man-deep.wav */; };
+		48B2005230C7E0C300D00EC6 /* yawn-boaring-man.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2003D30C7E0C300D00EC6 /* yawn-boaring-man.wav */; };
+		48B2005330C7E0C300D00EC6 /* coughy-angry-women.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFFB30C7E0C300D00EC6 /* coughy-angry-women.wav */; };
+		48B2005430C7E0C300D00EC6 /* duck-quack.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2000330C7E0C300D00EC6 /* duck-quack.wav */; };
+		48B2005530C7E0C300D00EC6 /* hiccup-male-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2001730C7E0C300D00EC6 /* hiccup-male-free.wav */; };
+		48B2005630C7E0C300D00EC6 /* happy-birthday-to-you-female-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2001530C7E0C300D00EC6 /* happy-birthday-to-you-female-free.wav */; };
+		48B2005730C7E0C300D00EC6 /* burp.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFEE30C7E0C300D00EC6 /* burp.wav */; };
+		48B2005830C7E0C300D00EC6 /* laugh-mischievous.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2001F30C7E0C300D00EC6 /* laugh-mischievous.wav */; };
+		48B2005930C7E0C300D00EC6 /* laugh-witch.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2002130C7E0C300D00EC6 /* laugh-witch.wav */; };
+		48B2005A30C7E0C300D00EC6 /* sneeze-girl-twice.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2002E30C7E0C300D00EC6 /* sneeze-girl-twice.wav */; };
+		48B2005B30C7E0C300D00EC6 /* snore-man-funny.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2003430C7E0C300D00EC6 /* snore-man-funny.wav */; };
+		48B2005C30C7E0C300D00EC6 /* stomach-growl-cartoon.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2003730C7E0C300D00EC6 /* stomach-growl-cartoon.wav */; };
+		48B2005D30C7E0C300D00EC6 /* woooooaah-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2003C30C7E0C300D00EC6 /* woooooaah-free.wav */; };
+		48B2005E30C7E0C300D00EC6 /* lick-lolipop.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2002330C7E0C300D00EC6 /* lick-lolipop.wav */; };
+		48B2005F30C7E0C300D00EC6 /* yawn-long-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2003E30C7E0C300D00EC6 /* yawn-long-free.wav */; };
+		48B2006030C7E0C300D00EC6 /* cough-vomit.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFF930C7E0C300D00EC6 /* cough-vomit.wav */; };
+		48B2006130C7E0C300D00EC6 /* cough-man-deep.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFF730C7E0C300D00EC6 /* cough-man-deep.wav */; };
+		48B2006230C7E0C300D00EC6 /* horn-vintage-car.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2001B30C7E0C300D00EC6 /* horn-vintage-car.wav */; };
+		48B2006330C7E0C300D00EC6 /* fart-loud.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2000730C7E0C300D00EC6 /* fart-loud.wav */; };
+		48B2006430C7E0C300D00EC6 /* ahh-screaming-girl-long.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFEA30C7E0C300D00EC6 /* ahh-screaming-girl-long.wav */; };
+		48B2006530C7E0C300D00EC6 /* laugh-funny-men.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2001D30C7E0C300D00EC6 /* laugh-funny-men.wav */; };
+		48B2006630C7E0C300D00EC6 /* pig-grunt.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2002530C7E0C300D00EC6 /* pig-grunt.wav */; };
+		48B2006730C7E0C300D00EC6 /* drink-slurp-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2000230C7E0C300D00EC6 /* drink-slurp-free.wav */; };
+		48B2006830C7E0C300D00EC6 /* woo-community-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2003A30C7E0C300D00EC6 /* woo-community-free.wav */; };
+		48B2006930C7E0C300D00EC6 /* fart-wet-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2000830C7E0C300D00EC6 /* fart-wet-free.wav */; };
+		48B2006A30C7E0C300D00EC6 /* fart-light-raspy-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2000630C7E0C300D00EC6 /* fart-light-raspy-free.wav */; };
+		48B2006B30C7E0C300D00EC6 /* ahhh-male.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFEB30C7E0C300D00EC6 /* ahhh-male.wav */; };
+		48B2006C30C7E0C300D00EC6 /* burp-man-gross.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFF230C7E0C300D00EC6 /* burp-man-gross.wav */; };
+		48B2006D30C7E0C300D00EC6 /* snore-two-times.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2003530C7E0C300D00EC6 /* snore-two-times.wav */; };
+		48B2006E30C7E0C300D00EC6 /* yawn-male.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2003F30C7E0C300D00EC6 /* yawn-male.wav */; };
+		48B2006F30C7E0C300D00EC6 /* ring-telephone.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2002B30C7E0C300D00EC6 /* ring-telephone.wav */; };
+		48B2007030C7E0C300D00EC6 /* cough-sickness-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFF830C7E0C300D00EC6 /* cough-sickness-free.wav */; };
+		48B2007130C7E0C300D00EC6 /* funny-fail.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2000930C7E0C300D00EC6 /* funny-fail.wav */; };
+		48B2007230C7E0C300D00EC6 /* sneeze-loud-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2002F30C7E0C300D00EC6 /* sneeze-loud-free.wav */; };
+		48B2007330C7E0C300D00EC6 /* laugh-girl-soft-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2001E30C7E0C300D00EC6 /* laugh-girl-soft-free.wav */; };
+		48B2007430C7E0C300D00EC6 /* scream-man-in-pain-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2002C30C7E0C300D00EC6 /* scream-man-in-pain-free.wav */; };
+		48B2007530C7E0C300D00EC6 /* ring-cellphone.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2002930C7E0C300D00EC6 /* ring-cellphone.wav */; };
+		48B2007630C7E0C300D00EC6 /* ghost-scary-scream.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2001130C7E0C300D00EC6 /* ghost-scary-scream.wav */; };
+		48B2007730C7E0C300D00EC6 /* ghost-halloween.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2001030C7E0C300D00EC6 /* ghost-halloween.wav */; };
+		48B2007830C7E0C300D00EC6 /* burp-fast.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFF030C7E0C300D00EC6 /* burp-fast.wav */; };
+		48B2007930C7E0C300D00EC6 /* scream-shock.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2002D30C7E0C300D00EC6 /* scream-shock.wav */; };
+		48B2007A30C7E0C300D00EC6 /* sneeze-teen-girl.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2003030C7E0C300D00EC6 /* sneeze-teen-girl.wav */; };
+		48B2007B30C7E0C300D00EC6 /* burp-deeper.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFEF30C7E0C300D00EC6 /* burp-deeper.wav */; };
+		48B2007C30C7E0C300D00EC6 /* burp-girl-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFF130C7E0C300D00EC6 /* burp-girl-free.wav */; };
+		48B2007D30C7E0C300D00EC6 /* ghost-screaming.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2001230C7E0C300D00EC6 /* ghost-screaming.wav */; };
+		48B2007E30C7E0C300D00EC6 /* laugh-evil-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2001C30C7E0C300D00EC6 /* laugh-evil-free.wav */; };
+		48B2007F30C7E0C300D00EC6 /* horn-car-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2001930C7E0C300D00EC6 /* horn-car-free.wav */; };
+		48B2008030C7E0C300D00EC6 /* lick.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2002230C7E0C300D00EC6 /* lick.wav */; };
+		48B2008130C7E0C300D00EC6 /* snore-man-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2003330C7E0C300D00EC6 /* snore-man-free.wav */; };
+		48B2008230C7E0C300D00EC6 /* doorbell-vintage.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2000130C7E0C300D00EC6 /* doorbell-vintage.wav */; };
+		48B2008330C7E0C300D00EC6 /* doorbell-ding-dong.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFFE30C7E0C300D00EC6 /* doorbell-ding-dong.wav */; };
+		48B2008430C7E0C300D00EC6 /* woo-teenage-girl-say.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2003B30C7E0C300D00EC6 /* woo-teenage-girl-say.wav */; };
+		48B2008530C7E0C300D00EC6 /* ahh-girl-free.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFE730C7E0C300D00EC6 /* ahh-girl-free.wav */; };
+		48B2008630C7E0C300D00EC6 /* cow-mooing.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFFC30C7E0C300D00EC6 /* cow-mooing.wav */; };
+		48B2008730C7E0C300D00EC6 /* gargle-then-spit.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2000D30C7E0C300D00EC6 /* gargle-then-spit.wav */; };
+		48B2008830C7E0C300D00EC6 /* happy-birthday-guitar.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2001430C7E0C300D00EC6 /* happy-birthday-guitar.wav */; };
+		48B2008930C7E0C300D00EC6 /* ring-rotary-phone.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2002A30C7E0C300D00EC6 /* ring-rotary-phone.wav */; };
+		48B2008A30C7E0C300D00EC6 /* burp-women.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFF430C7E0C300D00EC6 /* burp-women.wav */; };
+		48B2008B30C7E0C300D00EC6 /* happy-birthday-ukulel.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2001630C7E0C300D00EC6 /* happy-birthday-ukulel.wav */; };
+		48B2008C30C7E0C300D00EC6 /* whistle.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2003830C7E0C300D00EC6 /* whistle.wav */; };
+		48B2008D30C7E0C300D00EC6 /* stomach-growl.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2003630C7E0C300D00EC6 /* stomach-growl.wav */; };
+		48B2008E30C7E0C300D00EC6 /* whistle-police.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2003930C7E0C300D00EC6 /* whistle-police.wav */; };
+		48B2008F30C7E0C300D00EC6 /* gargle-water-throat.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2000E30C7E0C300D00EC6 /* gargle-water-throat.wav */; };
+		48B2009030C7E0C300D00EC6 /* horn-air.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2001830C7E0C300D00EC6 /* horn-air.wav */; };
+		48B2009130C7E0C300D00EC6 /* gaming-alert.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2000C30C7E0C300D00EC6 /* gaming-alert.wav */; };
+		48B2009230C7E0C300D00EC6 /* cough-women.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFFA30C7E0C300D00EC6 /* cough-women.wav */; };
+		48B2009330C7E0C300D00EC6 /* funny-minion.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2000A30C7E0C300D00EC6 /* funny-minion.wav */; };
+		48B2009430C7E0C300D00EC6 /* cough-man.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFF630C7E0C300D00EC6 /* cough-man.wav */; };
+		48B2009530C7E0C300D00EC6 /* brush-teeth.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFEC30C7E0C300D00EC6 /* brush-teeth.wav */; };
+		48B2009630C7E0C300D00EC6 /* damn-it.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFFD30C7E0C300D00EC6 /* damn-it.wav */; };
+		48B2009730C7E0C300D00EC6 /* fart-in-concert-hall.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2000530C7E0C300D00EC6 /* fart-in-concert-hall.wav */; };
+		48B2009830C7E0C300D00EC6 /* cat-meow.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48B2FFF530C7E0C300D00EC6 /* cat-meow.wav */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		480C980730ADA0E6007343BC /* iSounds Prank.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = "iSounds Prank.storekit"; sourceTree = "<group>"; };
-		48443E6E309C598900D5B5C7 /* ahhh-male.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "ahhh-male.mp3"; sourceTree = "<group>"; };
 		48443E6F309C598900D5B5C7 /* applause-audience-light.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "applause-audience-light.wav"; sourceTree = "<group>"; };
-		48443E70309C598900D5B5C7 /* burp.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = burp.mp3; sourceTree = "<group>"; };
-		48443E71309C598900D5B5C7 /* burp-fast.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "burp-fast.mp3"; sourceTree = "<group>"; };
-		48443E74309C598900D5B5C7 /* cat-meow.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "cat-meow.mp3"; sourceTree = "<group>"; };
 		48443E78309C598900D5B5C7 /* fart-funny-cartoon-fast.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "fart-funny-cartoon-fast.wav"; sourceTree = "<group>"; };
-		48443E79309C598900D5B5C7 /* fart-in-concert-hall.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "fart-in-concert-hall.mp3"; sourceTree = "<group>"; };
 		48443E7B309C598900D5B5C7 /* golf-ball-bouncing.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "golf-ball-bouncing.wav"; sourceTree = "<group>"; };
 		48443E7D309C598900D5B5C7 /* laugh-crowd.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "laugh-crowd.wav"; sourceTree = "<group>"; };
 		48443E7E309C598900D5B5C7 /* notification-bell.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "notification-bell.wav"; sourceTree = "<group>"; };
@@ -143,103 +151,121 @@
 		48443E86309C598900D5B5C7 /* sneeze-young-woman.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "sneeze-young-woman.wav"; sourceTree = "<group>"; };
 		48443E87309C598900D5B5C7 /* water-bathroom-sink-running.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "water-bathroom-sink-running.wav"; sourceTree = "<group>"; };
 		48443E88309C598900D5B5C7 /* water-bubble.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "water-bubble.wav"; sourceTree = "<group>"; };
-		48443E8B309C598900D5B5C7 /* woo-teenage-girl-say.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "woo-teenage-girl-say.mp3"; sourceTree = "<group>"; };
 		48443E8D309C598900D5B5C7 /* yawn-man-stretches.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "yawn-man-stretches.wav"; sourceTree = "<group>"; };
-		48443EB6309CE41700D5B5C7 /* ahh-male-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "ahh-male-free.mp3"; sourceTree = "<group>"; };
-		48443EB7309CE41700D5B5C7 /* burp-nice-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "burp-nice-free.mp3"; sourceTree = "<group>"; };
 		48443EB8309CE41700D5B5C7 /* cat-cartoon-kitty-meow-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "cat-cartoon-kitty-meow-free.wav"; sourceTree = "<group>"; };
 		48443EB9309CE41700D5B5C7 /* clown-horn-at-circus-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "clown-horn-at-circus-free.wav"; sourceTree = "<group>"; };
 		48443EBA309CE41700D5B5C7 /* explosion-in-battle-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "explosion-in-battle-free.wav"; sourceTree = "<group>"; };
 		48443EBB309CE41700D5B5C7 /* fart-cartoon-fail-blow-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "fart-cartoon-fail-blow-free.wav"; sourceTree = "<group>"; };
-		48443EBC309CE41700D5B5C7 /* fart-light-raspy-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "fart-light-raspy-free.mp3"; sourceTree = "<group>"; };
 		48443EBD309CE41700D5B5C7 /* laugh-cartoon-voice-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "laugh-cartoon-voice-free.wav"; sourceTree = "<group>"; };
 		48443EBE309CE41700D5B5C7 /* police-siren-us-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "police-siren-us-free.wav"; sourceTree = "<group>"; };
-		48443EC9309CEBF100D5B5C7 /* drink-slurp-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "drink-slurp-free.mp3"; sourceTree = "<group>"; };
 		48443ECB309D0B6600D5B5C7 /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
 		484E4095308F0F9200864143 /* iSounds.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iSounds.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4857ECD530C9039E001F0197 /* cock-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "cock-free.wav"; sourceTree = "<group>"; };
+		4857ECD630C9039E001F0197 /* cock-rooster-cry.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "cock-rooster-cry.wav"; sourceTree = "<group>"; };
+		4857ECD730C9039E001F0197 /* cock-wings-of-freedom.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "cock-wings-of-freedom.wav"; sourceTree = "<group>"; };
+		4857ECD830C9039E001F0197 /* dog-bark-angry.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "dog-bark-angry.wav"; sourceTree = "<group>"; };
+		4857ECD930C9039E001F0197 /* dog-bark-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "dog-bark-free.wav"; sourceTree = "<group>"; };
+		4857ECDA30C9039E001F0197 /* dog-bark-twice.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "dog-bark-twice.wav"; sourceTree = "<group>"; };
+		4857ECDB30C9039E001F0197 /* dog-barking-distant.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "dog-barking-distant.wav"; sourceTree = "<group>"; };
+		4857ECDC30C9039E001F0197 /* duck-quack-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "duck-quack-free.wav"; sourceTree = "<group>"; };
+		4857ECDD30C9039E001F0197 /* duck-quacking.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "duck-quacking.wav"; sourceTree = "<group>"; };
+		4857ECDE30C9039E001F0197 /* glass-blast.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "glass-blast.wav"; sourceTree = "<group>"; };
+		4857ECDF30C9039E001F0197 /* glass-break.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "glass-break.wav"; sourceTree = "<group>"; };
+		4857ECE030C9039E001F0197 /* glass-breaking-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "glass-breaking-free.wav"; sourceTree = "<group>"; };
+		4857ECE130C9039E001F0197 /* glass-shattering.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "glass-shattering.wav"; sourceTree = "<group>"; };
 		4857FC31309DD8AE00535633 /* pouring-water-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "pouring-water-free.wav"; sourceTree = "<group>"; };
 		4857FC32309DD8AE00535633 /* sneeze-sick-man-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "sneeze-sick-man-free.wav"; sourceTree = "<group>"; };
 		4857FC33309DD8AE00535633 /* water-sip-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "water-sip-free.wav"; sourceTree = "<group>"; };
-		4857FC34309DD8AE00535633 /* woo-community-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "woo-community-free.mp3"; sourceTree = "<group>"; };
 		4857FC35309DD8AE00535633 /* yawn-man-heavily-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "yawn-man-heavily-free.wav"; sourceTree = "<group>"; };
-		4857FC3B309DD8D200535633 /* ahh-girl-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "ahh-girl-free.mp3"; sourceTree = "<group>"; };
-		4857FC3C309DD8D200535633 /* ahh-girl-nonstop.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "ahh-girl-nonstop.mp3"; sourceTree = "<group>"; };
-		4857FC3D309DD8D200535633 /* brush-teeth.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "brush-teeth.mp3"; sourceTree = "<group>"; };
-		4857FC3E309DD8D200535633 /* brush-teeth-tongue-cleaning.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "brush-teeth-tongue-cleaning.mp3"; sourceTree = "<group>"; };
-		4857FC3F309DD8D200535633 /* burp-deeper.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "burp-deeper.mp3"; sourceTree = "<group>"; };
-		4857FC40309DD8D200535633 /* burp-girl-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "burp-girl-free.mp3"; sourceTree = "<group>"; };
-		4857FC41309DD8D200535633 /* burp-man-gross.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "burp-man-gross.mp3"; sourceTree = "<group>"; };
-		4857FC42309DD8D200535633 /* burp-women.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "burp-women.mp3"; sourceTree = "<group>"; };
-		4857FC43309DD8D200535633 /* cough-man.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "cough-man.mp3"; sourceTree = "<group>"; };
-		4857FC44309DD8D200535633 /* cough-man-deep.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "cough-man-deep.mp3"; sourceTree = "<group>"; };
-		4857FC45309DD8D200535633 /* cough-sickness-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "cough-sickness-free.mp3"; sourceTree = "<group>"; };
-		4857FC46309DD8D200535633 /* cough-vomit.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "cough-vomit.mp3"; sourceTree = "<group>"; };
-		4857FC47309DD8D200535633 /* cough-women.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "cough-women.mp3"; sourceTree = "<group>"; };
-		4857FC48309DD8D200535633 /* coughy-angry-women.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "coughy-angry-women.mp3"; sourceTree = "<group>"; };
-		4857FC49309DD8D200535633 /* cow-mooing.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "cow-mooing.mp3"; sourceTree = "<group>"; };
-		4857FC4A309DD8D200535633 /* damn-it.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "damn-it.mp3"; sourceTree = "<group>"; };
-		4857FC4B309DD8D200535633 /* duck-quack.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "duck-quack.mp3"; sourceTree = "<group>"; };
-		4857FC4C309DD8D200535633 /* fart-funny-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "fart-funny-free.mp3"; sourceTree = "<group>"; };
-		4857FC4D309DD8D200535633 /* fart-loud.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "fart-loud.mp3"; sourceTree = "<group>"; };
-		4857FC4E309DD8D200535633 /* fart-wet-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "fart-wet-free.mp3"; sourceTree = "<group>"; };
-		4857FC4F309DD8D200535633 /* funny-fail.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "funny-fail.mp3"; sourceTree = "<group>"; };
-		4857FC50309DD8D200535633 /* funny-minion.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "funny-minion.mp3"; sourceTree = "<group>"; };
-		4857FC51309DD8D200535633 /* funny-putri-lucu.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "funny-putri-lucu.mp3"; sourceTree = "<group>"; };
-		4857FC52309DD8D200535633 /* gaming-alert.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "gaming-alert.mp3"; sourceTree = "<group>"; };
-		4857FC53309DD8D200535633 /* gargle-then-spit.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "gargle-then-spit.mp3"; sourceTree = "<group>"; };
-		4857FC54309DD8D200535633 /* gargle-water-throat.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "gargle-water-throat.mp3"; sourceTree = "<group>"; };
-		4857FC55309DD8D200535633 /* hiccup-male-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "hiccup-male-free.mp3"; sourceTree = "<group>"; };
-		4857FC56309DD8D200535633 /* horn-air.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "horn-air.mp3"; sourceTree = "<group>"; };
-		4857FC57309DD8D200535633 /* horn-car-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "horn-car-free.mp3"; sourceTree = "<group>"; };
-		4857FC58309DD8D200535633 /* horn-cargo-ship.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "horn-cargo-ship.mp3"; sourceTree = "<group>"; };
-		4857FC59309DD8D200535633 /* horn-vintage-car.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "horn-vintage-car.mp3"; sourceTree = "<group>"; };
-		4857FC5A309DD8D200535633 /* laugh-evil-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "laugh-evil-free.mp3"; sourceTree = "<group>"; };
-		4857FC5B309DD8D200535633 /* laugh-funny-men.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "laugh-funny-men.mp3"; sourceTree = "<group>"; };
-		4857FC5C309DD8D200535633 /* laugh-girl-soft-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "laugh-girl-soft-free.mp3"; sourceTree = "<group>"; };
-		4857FC5D309DD8D200535633 /* laugh-mischievous.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "laugh-mischievous.mp3"; sourceTree = "<group>"; };
-		4857FC5E309DD8D200535633 /* laugh-sooo-funny.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "laugh-sooo-funny.mp3"; sourceTree = "<group>"; };
-		4857FC5F309DD8D200535633 /* laugh-witch.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "laugh-witch.mp3"; sourceTree = "<group>"; };
-		4857FC60309DD8D200535633 /* lick.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = lick.mp3; sourceTree = "<group>"; };
-		4857FC61309DD8D200535633 /* lick-lolipop.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "lick-lolipop.mp3"; sourceTree = "<group>"; };
-		4857FC62309DD8D200535633 /* oh-shit.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "oh-shit.mp3"; sourceTree = "<group>"; };
-		4857FC63309DD8D200535633 /* pig-grunt.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "pig-grunt.mp3"; sourceTree = "<group>"; };
-		4857FC64309DD8D200535633 /* pop.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = pop.mp3; sourceTree = "<group>"; };
-		4857FC65309DD8D200535633 /* pop-bubble.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "pop-bubble.mp3"; sourceTree = "<group>"; };
-		4857FC66309DD8D200535633 /* pop-wow.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "pop-wow.mp3"; sourceTree = "<group>"; };
-		4857FC67309DD8D200535633 /* ring-cellphone.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "ring-cellphone.mp3"; sourceTree = "<group>"; };
-		4857FC68309DD8D200535633 /* ring-rotary-phone.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "ring-rotary-phone.mp3"; sourceTree = "<group>"; };
-		4857FC69309DD8D200535633 /* ring-telephone.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "ring-telephone.mp3"; sourceTree = "<group>"; };
-		4857FC6A309DD8D200535633 /* scream-man-in-pain-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "scream-man-in-pain-free.mp3"; sourceTree = "<group>"; };
-		4857FC6B309DD8D200535633 /* scream-shock.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "scream-shock.mp3"; sourceTree = "<group>"; };
-		4857FC6C309DD8D200535633 /* sneeze-girl-twice.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "sneeze-girl-twice.mp3"; sourceTree = "<group>"; };
-		4857FC6D309DD8D200535633 /* sneeze-loud-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "sneeze-loud-free.mp3"; sourceTree = "<group>"; };
-		4857FC6E309DD8D200535633 /* sneeze-teen-girl.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "sneeze-teen-girl.mp3"; sourceTree = "<group>"; };
-		4857FC6F309DD8D200535633 /* snore-man-blowing-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "snore-man-blowing-free.mp3"; sourceTree = "<group>"; };
-		4857FC70309DD8D200535633 /* snore-man-deep.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "snore-man-deep.mp3"; sourceTree = "<group>"; };
-		4857FC71309DD8D200535633 /* snore-man-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "snore-man-free.mp3"; sourceTree = "<group>"; };
-		4857FC72309DD8D200535633 /* snore-man-funny.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "snore-man-funny.mp3"; sourceTree = "<group>"; };
-		4857FC73309DD8D200535633 /* snore-two-times.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "snore-two-times.mp3"; sourceTree = "<group>"; };
-		4857FC74309DD8D200535633 /* stomach-growl.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "stomach-growl.mp3"; sourceTree = "<group>"; };
-		4857FC75309DD8D200535633 /* stomach-growl-cartoon.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "stomach-growl-cartoon.mp3"; sourceTree = "<group>"; };
-		4857FC76309DD8D200535633 /* whistle.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = whistle.mp3; sourceTree = "<group>"; };
-		4857FC77309DD8D200535633 /* whistle-police.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "whistle-police.mp3"; sourceTree = "<group>"; };
-		4857FC78309DD8D200535633 /* woooooaah-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "woooooaah-free.mp3"; sourceTree = "<group>"; };
-		4857FC79309DD8D200535633 /* yawn-boaring-man.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "yawn-boaring-man.mp3"; sourceTree = "<group>"; };
-		4857FC7A309DD8D200535633 /* yawn-long-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "yawn-long-free.mp3"; sourceTree = "<group>"; };
-		4857FC7B309DD8D200535633 /* yawn-male.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "yawn-male.mp3"; sourceTree = "<group>"; };
-		485916A530A706EC00A5B0D1 /* ahh-screaming-girl-long.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "ahh-screaming-girl-long.mp3"; sourceTree = "<group>"; };
-		4874E8D930B8A6EF00B757E1 /* doorbell-ding-dong.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = "doorbell-ding-dong.m4a"; sourceTree = "<group>"; };
-		4874E8DA30B8A6EF00B757E1 /* doorbell-electronic-free.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = "doorbell-electronic-free.m4a"; sourceTree = "<group>"; };
-		4874E8DB30B8A6EF00B757E1 /* doorbell-free.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = "doorbell-free.m4a"; sourceTree = "<group>"; };
-		4874E8DC30B8A6EF00B757E1 /* ghost-creepy-ghost-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "ghost-creepy-ghost-free.mp3"; sourceTree = "<group>"; };
-		4874E8DD30B8A6EF00B757E1 /* ghost-halloween.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "ghost-halloween.mp3"; sourceTree = "<group>"; };
-		4874E8DE30B8A6EF00B757E1 /* ghost-scary-scream.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "ghost-scary-scream.mp3"; sourceTree = "<group>"; };
-		4874E8DF30B8A6EF00B757E1 /* ghost-screaming.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "ghost-screaming.mp3"; sourceTree = "<group>"; };
-		4874E8E030B8A6EF00B757E1 /* ghostly-wail-free.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "ghostly-wail-free.mp3"; sourceTree = "<group>"; };
-		4874E8E130B8A6EF00B757E1 /* happy-birthday-guitar.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "happy-birthday-guitar.mp3"; sourceTree = "<group>"; };
-		4874E8E230B8A6EF00B757E1 /* happy-birthday-to-you-female-free.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = "happy-birthday-to-you-female-free.m4a"; sourceTree = "<group>"; };
-		4874E8E330B8A6EF00B757E1 /* happy-birthday-ukulel.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = "happy-birthday-ukulel.m4a"; sourceTree = "<group>"; };
-		4874E8F230B8AC7500B757E1 /* doorbell-vintage.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = "doorbell-vintage.m4a"; sourceTree = "<group>"; };
+		48B2000030C7E0C300D00EC6 /* doorbell-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "doorbell-free.wav"; sourceTree = "<group>"; };
+		48B2000130C7E0C300D00EC6 /* doorbell-vintage.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "doorbell-vintage.wav"; sourceTree = "<group>"; };
+		48B2000230C7E0C300D00EC6 /* drink-slurp-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "drink-slurp-free.wav"; sourceTree = "<group>"; };
+		48B2000330C7E0C300D00EC6 /* duck-quack.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "duck-quack.wav"; sourceTree = "<group>"; };
+		48B2000430C7E0C300D00EC6 /* fart-funny-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "fart-funny-free.wav"; sourceTree = "<group>"; };
+		48B2000530C7E0C300D00EC6 /* fart-in-concert-hall.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "fart-in-concert-hall.wav"; sourceTree = "<group>"; };
+		48B2000630C7E0C300D00EC6 /* fart-light-raspy-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "fart-light-raspy-free.wav"; sourceTree = "<group>"; };
+		48B2000730C7E0C300D00EC6 /* fart-loud.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "fart-loud.wav"; sourceTree = "<group>"; };
+		48B2000830C7E0C300D00EC6 /* fart-wet-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "fart-wet-free.wav"; sourceTree = "<group>"; };
+		48B2000930C7E0C300D00EC6 /* funny-fail.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "funny-fail.wav"; sourceTree = "<group>"; };
+		48B2000A30C7E0C300D00EC6 /* funny-minion.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "funny-minion.wav"; sourceTree = "<group>"; };
+		48B2000B30C7E0C300D00EC6 /* funny-putri-lucu.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "funny-putri-lucu.wav"; sourceTree = "<group>"; };
+		48B2000C30C7E0C300D00EC6 /* gaming-alert.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "gaming-alert.wav"; sourceTree = "<group>"; };
+		48B2000D30C7E0C300D00EC6 /* gargle-then-spit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "gargle-then-spit.wav"; sourceTree = "<group>"; };
+		48B2000E30C7E0C300D00EC6 /* gargle-water-throat.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "gargle-water-throat.wav"; sourceTree = "<group>"; };
+		48B2000F30C7E0C300D00EC6 /* ghost-creepy-ghost-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "ghost-creepy-ghost-free.wav"; sourceTree = "<group>"; };
+		48B2001030C7E0C300D00EC6 /* ghost-halloween.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "ghost-halloween.wav"; sourceTree = "<group>"; };
+		48B2001130C7E0C300D00EC6 /* ghost-scary-scream.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "ghost-scary-scream.wav"; sourceTree = "<group>"; };
+		48B2001230C7E0C300D00EC6 /* ghost-screaming.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "ghost-screaming.wav"; sourceTree = "<group>"; };
+		48B2001330C7E0C300D00EC6 /* ghostly-wail-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "ghostly-wail-free.wav"; sourceTree = "<group>"; };
+		48B2001430C7E0C300D00EC6 /* happy-birthday-guitar.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "happy-birthday-guitar.wav"; sourceTree = "<group>"; };
+		48B2001530C7E0C300D00EC6 /* happy-birthday-to-you-female-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "happy-birthday-to-you-female-free.wav"; sourceTree = "<group>"; };
+		48B2001630C7E0C300D00EC6 /* happy-birthday-ukulel.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "happy-birthday-ukulel.wav"; sourceTree = "<group>"; };
+		48B2001730C7E0C300D00EC6 /* hiccup-male-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "hiccup-male-free.wav"; sourceTree = "<group>"; };
+		48B2001830C7E0C300D00EC6 /* horn-air.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "horn-air.wav"; sourceTree = "<group>"; };
+		48B2001930C7E0C300D00EC6 /* horn-car-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "horn-car-free.wav"; sourceTree = "<group>"; };
+		48B2001A30C7E0C300D00EC6 /* horn-cargo-ship.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "horn-cargo-ship.wav"; sourceTree = "<group>"; };
+		48B2001B30C7E0C300D00EC6 /* horn-vintage-car.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "horn-vintage-car.wav"; sourceTree = "<group>"; };
+		48B2001C30C7E0C300D00EC6 /* laugh-evil-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "laugh-evil-free.wav"; sourceTree = "<group>"; };
+		48B2001D30C7E0C300D00EC6 /* laugh-funny-men.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "laugh-funny-men.wav"; sourceTree = "<group>"; };
+		48B2001E30C7E0C300D00EC6 /* laugh-girl-soft-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "laugh-girl-soft-free.wav"; sourceTree = "<group>"; };
+		48B2001F30C7E0C300D00EC6 /* laugh-mischievous.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "laugh-mischievous.wav"; sourceTree = "<group>"; };
+		48B2002030C7E0C300D00EC6 /* laugh-sooo-funny.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "laugh-sooo-funny.wav"; sourceTree = "<group>"; };
+		48B2002130C7E0C300D00EC6 /* laugh-witch.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "laugh-witch.wav"; sourceTree = "<group>"; };
+		48B2002230C7E0C300D00EC6 /* lick.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = lick.wav; sourceTree = "<group>"; };
+		48B2002330C7E0C300D00EC6 /* lick-lolipop.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "lick-lolipop.wav"; sourceTree = "<group>"; };
+		48B2002430C7E0C300D00EC6 /* oh-shit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "oh-shit.wav"; sourceTree = "<group>"; };
+		48B2002530C7E0C300D00EC6 /* pig-grunt.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "pig-grunt.wav"; sourceTree = "<group>"; };
+		48B2002630C7E0C300D00EC6 /* pop.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = pop.wav; sourceTree = "<group>"; };
+		48B2002730C7E0C300D00EC6 /* pop-bubble.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "pop-bubble.wav"; sourceTree = "<group>"; };
+		48B2002830C7E0C300D00EC6 /* pop-wow.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "pop-wow.wav"; sourceTree = "<group>"; };
+		48B2002930C7E0C300D00EC6 /* ring-cellphone.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "ring-cellphone.wav"; sourceTree = "<group>"; };
+		48B2002A30C7E0C300D00EC6 /* ring-rotary-phone.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "ring-rotary-phone.wav"; sourceTree = "<group>"; };
+		48B2002B30C7E0C300D00EC6 /* ring-telephone.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "ring-telephone.wav"; sourceTree = "<group>"; };
+		48B2002C30C7E0C300D00EC6 /* scream-man-in-pain-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "scream-man-in-pain-free.wav"; sourceTree = "<group>"; };
+		48B2002D30C7E0C300D00EC6 /* scream-shock.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "scream-shock.wav"; sourceTree = "<group>"; };
+		48B2002E30C7E0C300D00EC6 /* sneeze-girl-twice.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "sneeze-girl-twice.wav"; sourceTree = "<group>"; };
+		48B2002F30C7E0C300D00EC6 /* sneeze-loud-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "sneeze-loud-free.wav"; sourceTree = "<group>"; };
+		48B2003030C7E0C300D00EC6 /* sneeze-teen-girl.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "sneeze-teen-girl.wav"; sourceTree = "<group>"; };
+		48B2003130C7E0C300D00EC6 /* snore-man-blowing-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "snore-man-blowing-free.wav"; sourceTree = "<group>"; };
+		48B2003230C7E0C300D00EC6 /* snore-man-deep.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "snore-man-deep.wav"; sourceTree = "<group>"; };
+		48B2003330C7E0C300D00EC6 /* snore-man-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "snore-man-free.wav"; sourceTree = "<group>"; };
+		48B2003430C7E0C300D00EC6 /* snore-man-funny.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "snore-man-funny.wav"; sourceTree = "<group>"; };
+		48B2003530C7E0C300D00EC6 /* snore-two-times.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "snore-two-times.wav"; sourceTree = "<group>"; };
+		48B2003630C7E0C300D00EC6 /* stomach-growl.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "stomach-growl.wav"; sourceTree = "<group>"; };
+		48B2003730C7E0C300D00EC6 /* stomach-growl-cartoon.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "stomach-growl-cartoon.wav"; sourceTree = "<group>"; };
+		48B2003830C7E0C300D00EC6 /* whistle.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = whistle.wav; sourceTree = "<group>"; };
+		48B2003930C7E0C300D00EC6 /* whistle-police.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "whistle-police.wav"; sourceTree = "<group>"; };
+		48B2003A30C7E0C300D00EC6 /* woo-community-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "woo-community-free.wav"; sourceTree = "<group>"; };
+		48B2003B30C7E0C300D00EC6 /* woo-teenage-girl-say.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "woo-teenage-girl-say.wav"; sourceTree = "<group>"; };
+		48B2003C30C7E0C300D00EC6 /* woooooaah-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "woooooaah-free.wav"; sourceTree = "<group>"; };
+		48B2003D30C7E0C300D00EC6 /* yawn-boaring-man.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "yawn-boaring-man.wav"; sourceTree = "<group>"; };
+		48B2003E30C7E0C300D00EC6 /* yawn-long-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "yawn-long-free.wav"; sourceTree = "<group>"; };
+		48B2003F30C7E0C300D00EC6 /* yawn-male.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "yawn-male.wav"; sourceTree = "<group>"; };
+		48B2FFE730C7E0C300D00EC6 /* ahh-girl-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "ahh-girl-free.wav"; sourceTree = "<group>"; };
+		48B2FFE830C7E0C300D00EC6 /* ahh-girl-nonstop.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "ahh-girl-nonstop.wav"; sourceTree = "<group>"; };
+		48B2FFE930C7E0C300D00EC6 /* ahh-male-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "ahh-male-free.wav"; sourceTree = "<group>"; };
+		48B2FFEA30C7E0C300D00EC6 /* ahh-screaming-girl-long.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "ahh-screaming-girl-long.wav"; sourceTree = "<group>"; };
+		48B2FFEB30C7E0C300D00EC6 /* ahhh-male.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "ahhh-male.wav"; sourceTree = "<group>"; };
+		48B2FFEC30C7E0C300D00EC6 /* brush-teeth.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "brush-teeth.wav"; sourceTree = "<group>"; };
+		48B2FFED30C7E0C300D00EC6 /* brush-teeth-tongue-cleaning.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "brush-teeth-tongue-cleaning.wav"; sourceTree = "<group>"; };
+		48B2FFEE30C7E0C300D00EC6 /* burp.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = burp.wav; sourceTree = "<group>"; };
+		48B2FFEF30C7E0C300D00EC6 /* burp-deeper.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "burp-deeper.wav"; sourceTree = "<group>"; };
+		48B2FFF030C7E0C300D00EC6 /* burp-fast.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "burp-fast.wav"; sourceTree = "<group>"; };
+		48B2FFF130C7E0C300D00EC6 /* burp-girl-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "burp-girl-free.wav"; sourceTree = "<group>"; };
+		48B2FFF230C7E0C300D00EC6 /* burp-man-gross.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "burp-man-gross.wav"; sourceTree = "<group>"; };
+		48B2FFF330C7E0C300D00EC6 /* burp-nice-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "burp-nice-free.wav"; sourceTree = "<group>"; };
+		48B2FFF430C7E0C300D00EC6 /* burp-women.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "burp-women.wav"; sourceTree = "<group>"; };
+		48B2FFF530C7E0C300D00EC6 /* cat-meow.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "cat-meow.wav"; sourceTree = "<group>"; };
+		48B2FFF630C7E0C300D00EC6 /* cough-man.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "cough-man.wav"; sourceTree = "<group>"; };
+		48B2FFF730C7E0C300D00EC6 /* cough-man-deep.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "cough-man-deep.wav"; sourceTree = "<group>"; };
+		48B2FFF830C7E0C300D00EC6 /* cough-sickness-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "cough-sickness-free.wav"; sourceTree = "<group>"; };
+		48B2FFF930C7E0C300D00EC6 /* cough-vomit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "cough-vomit.wav"; sourceTree = "<group>"; };
+		48B2FFFA30C7E0C300D00EC6 /* cough-women.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "cough-women.wav"; sourceTree = "<group>"; };
+		48B2FFFB30C7E0C300D00EC6 /* coughy-angry-women.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "coughy-angry-women.wav"; sourceTree = "<group>"; };
+		48B2FFFC30C7E0C300D00EC6 /* cow-mooing.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "cow-mooing.wav"; sourceTree = "<group>"; };
+		48B2FFFD30C7E0C300D00EC6 /* damn-it.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "damn-it.wav"; sourceTree = "<group>"; };
+		48B2FFFE30C7E0C300D00EC6 /* doorbell-ding-dong.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "doorbell-ding-dong.wav"; sourceTree = "<group>"; };
+		48B2FFFF30C7E0C300D00EC6 /* doorbell-electronic-free.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "doorbell-electronic-free.wav"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -295,106 +321,120 @@
 		484E4147308F486800864143 /* Sounds */ = {
 			isa = PBXGroup;
 			children = (
-				4874E8F230B8AC7500B757E1 /* doorbell-vintage.m4a */,
-				4874E8D930B8A6EF00B757E1 /* doorbell-ding-dong.m4a */,
-				4874E8DA30B8A6EF00B757E1 /* doorbell-electronic-free.m4a */,
-				4874E8DB30B8A6EF00B757E1 /* doorbell-free.m4a */,
-				4874E8DC30B8A6EF00B757E1 /* ghost-creepy-ghost-free.mp3 */,
-				4874E8DD30B8A6EF00B757E1 /* ghost-halloween.mp3 */,
-				4874E8DE30B8A6EF00B757E1 /* ghost-scary-scream.mp3 */,
-				4874E8DF30B8A6EF00B757E1 /* ghost-screaming.mp3 */,
-				4874E8E030B8A6EF00B757E1 /* ghostly-wail-free.mp3 */,
-				4874E8E130B8A6EF00B757E1 /* happy-birthday-guitar.mp3 */,
-				4874E8E230B8A6EF00B757E1 /* happy-birthday-to-you-female-free.m4a */,
-				4874E8E330B8A6EF00B757E1 /* happy-birthday-ukulel.m4a */,
-				485916A530A706EC00A5B0D1 /* ahh-screaming-girl-long.mp3 */,
-				4857FC3B309DD8D200535633 /* ahh-girl-free.mp3 */,
-				4857FC3C309DD8D200535633 /* ahh-girl-nonstop.mp3 */,
-				4857FC3D309DD8D200535633 /* brush-teeth.mp3 */,
-				4857FC3E309DD8D200535633 /* brush-teeth-tongue-cleaning.mp3 */,
-				4857FC3F309DD8D200535633 /* burp-deeper.mp3 */,
-				4857FC40309DD8D200535633 /* burp-girl-free.mp3 */,
-				4857FC41309DD8D200535633 /* burp-man-gross.mp3 */,
-				4857FC42309DD8D200535633 /* burp-women.mp3 */,
-				4857FC43309DD8D200535633 /* cough-man.mp3 */,
-				4857FC44309DD8D200535633 /* cough-man-deep.mp3 */,
-				4857FC45309DD8D200535633 /* cough-sickness-free.mp3 */,
-				4857FC46309DD8D200535633 /* cough-vomit.mp3 */,
-				4857FC47309DD8D200535633 /* cough-women.mp3 */,
-				4857FC48309DD8D200535633 /* coughy-angry-women.mp3 */,
-				4857FC49309DD8D200535633 /* cow-mooing.mp3 */,
-				4857FC4A309DD8D200535633 /* damn-it.mp3 */,
-				4857FC4B309DD8D200535633 /* duck-quack.mp3 */,
-				4857FC4C309DD8D200535633 /* fart-funny-free.mp3 */,
-				4857FC4D309DD8D200535633 /* fart-loud.mp3 */,
-				4857FC4E309DD8D200535633 /* fart-wet-free.mp3 */,
-				4857FC4F309DD8D200535633 /* funny-fail.mp3 */,
-				4857FC50309DD8D200535633 /* funny-minion.mp3 */,
-				4857FC51309DD8D200535633 /* funny-putri-lucu.mp3 */,
-				4857FC52309DD8D200535633 /* gaming-alert.mp3 */,
-				4857FC53309DD8D200535633 /* gargle-then-spit.mp3 */,
-				4857FC54309DD8D200535633 /* gargle-water-throat.mp3 */,
-				4857FC55309DD8D200535633 /* hiccup-male-free.mp3 */,
-				4857FC56309DD8D200535633 /* horn-air.mp3 */,
-				4857FC57309DD8D200535633 /* horn-car-free.mp3 */,
-				4857FC58309DD8D200535633 /* horn-cargo-ship.mp3 */,
-				4857FC59309DD8D200535633 /* horn-vintage-car.mp3 */,
-				4857FC5A309DD8D200535633 /* laugh-evil-free.mp3 */,
-				4857FC5B309DD8D200535633 /* laugh-funny-men.mp3 */,
-				4857FC5C309DD8D200535633 /* laugh-girl-soft-free.mp3 */,
-				4857FC5D309DD8D200535633 /* laugh-mischievous.mp3 */,
-				4857FC5E309DD8D200535633 /* laugh-sooo-funny.mp3 */,
-				4857FC5F309DD8D200535633 /* laugh-witch.mp3 */,
-				4857FC60309DD8D200535633 /* lick.mp3 */,
-				4857FC61309DD8D200535633 /* lick-lolipop.mp3 */,
-				4857FC62309DD8D200535633 /* oh-shit.mp3 */,
-				4857FC63309DD8D200535633 /* pig-grunt.mp3 */,
-				4857FC64309DD8D200535633 /* pop.mp3 */,
-				4857FC65309DD8D200535633 /* pop-bubble.mp3 */,
-				4857FC66309DD8D200535633 /* pop-wow.mp3 */,
-				4857FC67309DD8D200535633 /* ring-cellphone.mp3 */,
-				4857FC68309DD8D200535633 /* ring-rotary-phone.mp3 */,
-				4857FC69309DD8D200535633 /* ring-telephone.mp3 */,
-				4857FC6A309DD8D200535633 /* scream-man-in-pain-free.mp3 */,
-				4857FC6B309DD8D200535633 /* scream-shock.mp3 */,
-				4857FC6C309DD8D200535633 /* sneeze-girl-twice.mp3 */,
-				4857FC6D309DD8D200535633 /* sneeze-loud-free.mp3 */,
-				4857FC6E309DD8D200535633 /* sneeze-teen-girl.mp3 */,
-				4857FC6F309DD8D200535633 /* snore-man-blowing-free.mp3 */,
-				4857FC70309DD8D200535633 /* snore-man-deep.mp3 */,
-				4857FC71309DD8D200535633 /* snore-man-free.mp3 */,
-				4857FC72309DD8D200535633 /* snore-man-funny.mp3 */,
-				4857FC73309DD8D200535633 /* snore-two-times.mp3 */,
-				4857FC74309DD8D200535633 /* stomach-growl.mp3 */,
-				4857FC75309DD8D200535633 /* stomach-growl-cartoon.mp3 */,
-				4857FC76309DD8D200535633 /* whistle.mp3 */,
-				4857FC77309DD8D200535633 /* whistle-police.mp3 */,
-				4857FC78309DD8D200535633 /* woooooaah-free.mp3 */,
-				4857FC79309DD8D200535633 /* yawn-boaring-man.mp3 */,
-				4857FC7A309DD8D200535633 /* yawn-long-free.mp3 */,
-				4857FC7B309DD8D200535633 /* yawn-male.mp3 */,
-				48443EC9309CEBF100D5B5C7 /* drink-slurp-free.mp3 */,
-				48443EB6309CE41700D5B5C7 /* ahh-male-free.mp3 */,
-				48443EB7309CE41700D5B5C7 /* burp-nice-free.mp3 */,
+				4857ECD530C9039E001F0197 /* cock-free.wav */,
+				4857ECD630C9039E001F0197 /* cock-rooster-cry.wav */,
+				4857ECD730C9039E001F0197 /* cock-wings-of-freedom.wav */,
+				4857ECD830C9039E001F0197 /* dog-bark-angry.wav */,
+				4857ECD930C9039E001F0197 /* dog-bark-free.wav */,
+				4857ECDA30C9039E001F0197 /* dog-bark-twice.wav */,
+				4857ECDB30C9039E001F0197 /* dog-barking-distant.wav */,
+				4857ECDC30C9039E001F0197 /* duck-quack-free.wav */,
+				4857ECDD30C9039E001F0197 /* duck-quacking.wav */,
+				4857ECDE30C9039E001F0197 /* glass-blast.wav */,
+				4857ECDF30C9039E001F0197 /* glass-break.wav */,
+				4857ECE030C9039E001F0197 /* glass-breaking-free.wav */,
+				4857ECE130C9039E001F0197 /* glass-shattering.wav */,
+				48B2FFE730C7E0C300D00EC6 /* ahh-girl-free.wav */,
+				48B2FFE830C7E0C300D00EC6 /* ahh-girl-nonstop.wav */,
+				48B2FFE930C7E0C300D00EC6 /* ahh-male-free.wav */,
+				48B2FFEA30C7E0C300D00EC6 /* ahh-screaming-girl-long.wav */,
+				48B2FFEB30C7E0C300D00EC6 /* ahhh-male.wav */,
+				48B2FFEC30C7E0C300D00EC6 /* brush-teeth.wav */,
+				48B2FFED30C7E0C300D00EC6 /* brush-teeth-tongue-cleaning.wav */,
+				48B2FFEE30C7E0C300D00EC6 /* burp.wav */,
+				48B2FFEF30C7E0C300D00EC6 /* burp-deeper.wav */,
+				48B2FFF030C7E0C300D00EC6 /* burp-fast.wav */,
+				48B2FFF130C7E0C300D00EC6 /* burp-girl-free.wav */,
+				48B2FFF230C7E0C300D00EC6 /* burp-man-gross.wav */,
+				48B2FFF330C7E0C300D00EC6 /* burp-nice-free.wav */,
+				48B2FFF430C7E0C300D00EC6 /* burp-women.wav */,
+				48B2FFF530C7E0C300D00EC6 /* cat-meow.wav */,
+				48B2FFF630C7E0C300D00EC6 /* cough-man.wav */,
+				48B2FFF730C7E0C300D00EC6 /* cough-man-deep.wav */,
+				48B2FFF830C7E0C300D00EC6 /* cough-sickness-free.wav */,
+				48B2FFF930C7E0C300D00EC6 /* cough-vomit.wav */,
+				48B2FFFA30C7E0C300D00EC6 /* cough-women.wav */,
+				48B2FFFB30C7E0C300D00EC6 /* coughy-angry-women.wav */,
+				48B2FFFC30C7E0C300D00EC6 /* cow-mooing.wav */,
+				48B2FFFD30C7E0C300D00EC6 /* damn-it.wav */,
+				48B2FFFE30C7E0C300D00EC6 /* doorbell-ding-dong.wav */,
+				48B2FFFF30C7E0C300D00EC6 /* doorbell-electronic-free.wav */,
+				48B2000030C7E0C300D00EC6 /* doorbell-free.wav */,
+				48B2000130C7E0C300D00EC6 /* doorbell-vintage.wav */,
+				48B2000230C7E0C300D00EC6 /* drink-slurp-free.wav */,
+				48B2000330C7E0C300D00EC6 /* duck-quack.wav */,
+				48B2000430C7E0C300D00EC6 /* fart-funny-free.wav */,
+				48B2000530C7E0C300D00EC6 /* fart-in-concert-hall.wav */,
+				48B2000630C7E0C300D00EC6 /* fart-light-raspy-free.wav */,
+				48B2000730C7E0C300D00EC6 /* fart-loud.wav */,
+				48B2000830C7E0C300D00EC6 /* fart-wet-free.wav */,
+				48B2000930C7E0C300D00EC6 /* funny-fail.wav */,
+				48B2000A30C7E0C300D00EC6 /* funny-minion.wav */,
+				48B2000B30C7E0C300D00EC6 /* funny-putri-lucu.wav */,
+				48B2000C30C7E0C300D00EC6 /* gaming-alert.wav */,
+				48B2000D30C7E0C300D00EC6 /* gargle-then-spit.wav */,
+				48B2000E30C7E0C300D00EC6 /* gargle-water-throat.wav */,
+				48B2000F30C7E0C300D00EC6 /* ghost-creepy-ghost-free.wav */,
+				48B2001030C7E0C300D00EC6 /* ghost-halloween.wav */,
+				48B2001130C7E0C300D00EC6 /* ghost-scary-scream.wav */,
+				48B2001230C7E0C300D00EC6 /* ghost-screaming.wav */,
+				48B2001330C7E0C300D00EC6 /* ghostly-wail-free.wav */,
+				48B2001430C7E0C300D00EC6 /* happy-birthday-guitar.wav */,
+				48B2001530C7E0C300D00EC6 /* happy-birthday-to-you-female-free.wav */,
+				48B2001630C7E0C300D00EC6 /* happy-birthday-ukulel.wav */,
+				48B2001730C7E0C300D00EC6 /* hiccup-male-free.wav */,
+				48B2001830C7E0C300D00EC6 /* horn-air.wav */,
+				48B2001930C7E0C300D00EC6 /* horn-car-free.wav */,
+				48B2001A30C7E0C300D00EC6 /* horn-cargo-ship.wav */,
+				48B2001B30C7E0C300D00EC6 /* horn-vintage-car.wav */,
+				48B2001C30C7E0C300D00EC6 /* laugh-evil-free.wav */,
+				48B2001D30C7E0C300D00EC6 /* laugh-funny-men.wav */,
+				48B2001E30C7E0C300D00EC6 /* laugh-girl-soft-free.wav */,
+				48B2001F30C7E0C300D00EC6 /* laugh-mischievous.wav */,
+				48B2002030C7E0C300D00EC6 /* laugh-sooo-funny.wav */,
+				48B2002130C7E0C300D00EC6 /* laugh-witch.wav */,
+				48B2002230C7E0C300D00EC6 /* lick.wav */,
+				48B2002330C7E0C300D00EC6 /* lick-lolipop.wav */,
+				48B2002430C7E0C300D00EC6 /* oh-shit.wav */,
+				48B2002530C7E0C300D00EC6 /* pig-grunt.wav */,
+				48B2002630C7E0C300D00EC6 /* pop.wav */,
+				48B2002730C7E0C300D00EC6 /* pop-bubble.wav */,
+				48B2002830C7E0C300D00EC6 /* pop-wow.wav */,
+				48B2002930C7E0C300D00EC6 /* ring-cellphone.wav */,
+				48B2002A30C7E0C300D00EC6 /* ring-rotary-phone.wav */,
+				48B2002B30C7E0C300D00EC6 /* ring-telephone.wav */,
+				48B2002C30C7E0C300D00EC6 /* scream-man-in-pain-free.wav */,
+				48B2002D30C7E0C300D00EC6 /* scream-shock.wav */,
+				48B2002E30C7E0C300D00EC6 /* sneeze-girl-twice.wav */,
+				48B2002F30C7E0C300D00EC6 /* sneeze-loud-free.wav */,
+				48B2003030C7E0C300D00EC6 /* sneeze-teen-girl.wav */,
+				48B2003130C7E0C300D00EC6 /* snore-man-blowing-free.wav */,
+				48B2003230C7E0C300D00EC6 /* snore-man-deep.wav */,
+				48B2003330C7E0C300D00EC6 /* snore-man-free.wav */,
+				48B2003430C7E0C300D00EC6 /* snore-man-funny.wav */,
+				48B2003530C7E0C300D00EC6 /* snore-two-times.wav */,
+				48B2003630C7E0C300D00EC6 /* stomach-growl.wav */,
+				48B2003730C7E0C300D00EC6 /* stomach-growl-cartoon.wav */,
+				48B2003830C7E0C300D00EC6 /* whistle.wav */,
+				48B2003930C7E0C300D00EC6 /* whistle-police.wav */,
+				48B2003A30C7E0C300D00EC6 /* woo-community-free.wav */,
+				48B2003B30C7E0C300D00EC6 /* woo-teenage-girl-say.wav */,
+				48B2003C30C7E0C300D00EC6 /* woooooaah-free.wav */,
+				48B2003D30C7E0C300D00EC6 /* yawn-boaring-man.wav */,
+				48B2003E30C7E0C300D00EC6 /* yawn-long-free.wav */,
+				48B2003F30C7E0C300D00EC6 /* yawn-male.wav */,
 				48443EB8309CE41700D5B5C7 /* cat-cartoon-kitty-meow-free.wav */,
 				48443EB9309CE41700D5B5C7 /* clown-horn-at-circus-free.wav */,
 				48443EBA309CE41700D5B5C7 /* explosion-in-battle-free.wav */,
 				48443EBB309CE41700D5B5C7 /* fart-cartoon-fail-blow-free.wav */,
-				48443EBC309CE41700D5B5C7 /* fart-light-raspy-free.mp3 */,
 				48443EBD309CE41700D5B5C7 /* laugh-cartoon-voice-free.wav */,
 				48443EBE309CE41700D5B5C7 /* police-siren-us-free.wav */,
-				48443E6E309C598900D5B5C7 /* ahhh-male.mp3 */,
 				48443E6F309C598900D5B5C7 /* applause-audience-light.wav */,
-				48443E70309C598900D5B5C7 /* burp.mp3 */,
-				48443E71309C598900D5B5C7 /* burp-fast.mp3 */,
-				48443E74309C598900D5B5C7 /* cat-meow.mp3 */,
 				48443E78309C598900D5B5C7 /* fart-funny-cartoon-fast.wav */,
-				48443E79309C598900D5B5C7 /* fart-in-concert-hall.mp3 */,
 				48443E7B309C598900D5B5C7 /* golf-ball-bouncing.wav */,
 				4857FC31309DD8AE00535633 /* pouring-water-free.wav */,
 				4857FC32309DD8AE00535633 /* sneeze-sick-man-free.wav */,
 				4857FC33309DD8AE00535633 /* water-sip-free.wav */,
-				4857FC34309DD8AE00535633 /* woo-community-free.mp3 */,
 				4857FC35309DD8AE00535633 /* yawn-man-heavily-free.wav */,
 				48443E7D309C598900D5B5C7 /* laugh-crowd.wav */,
 				48443E7E309C598900D5B5C7 /* notification-bell.wav */,
@@ -405,7 +445,6 @@
 				48443E86309C598900D5B5C7 /* sneeze-young-woman.wav */,
 				48443E87309C598900D5B5C7 /* water-bathroom-sink-running.wav */,
 				48443E88309C598900D5B5C7 /* water-bubble.wav */,
-				48443E8B309C598900D5B5C7 /* woo-teenage-girl-say.mp3 */,
 				48443E8D309C598900D5B5C7 /* yawn-man-stretches.wav */,
 			);
 			path = Sounds;
@@ -479,116 +518,129 @@
 				48443E8E309C598900D5B5C7 /* fart-funny-cartoon-fast.wav in Resources */,
 				48443E90309C598900D5B5C7 /* applause-audience-light.wav in Resources */,
 				48443E94309C598900D5B5C7 /* notification-bell.wav in Resources */,
-				4874E8E430B8A6EF00B757E1 /* happy-birthday-to-you-female-free.m4a in Resources */,
-				4874E8E530B8A6EF00B757E1 /* happy-birthday-ukulel.m4a in Resources */,
-				4874E8E630B8A6EF00B757E1 /* ghost-screaming.mp3 in Resources */,
-				4874E8E730B8A6EF00B757E1 /* ghost-scary-scream.mp3 in Resources */,
-				4874E8E830B8A6EF00B757E1 /* happy-birthday-guitar.mp3 in Resources */,
-				4874E8E930B8A6EF00B757E1 /* ghostly-wail-free.mp3 in Resources */,
-				4874E8EB30B8A6EF00B757E1 /* ghost-creepy-ghost-free.mp3 in Resources */,
-				4874E8EC30B8A6EF00B757E1 /* doorbell-electronic-free.m4a in Resources */,
-				4874E8ED30B8A6EF00B757E1 /* doorbell-free.m4a in Resources */,
-				4874E8EE30B8A6EF00B757E1 /* doorbell-ding-dong.m4a in Resources */,
-				4874E8EF30B8A6EF00B757E1 /* ghost-halloween.mp3 in Resources */,
 				48443E95309C598900D5B5C7 /* pouring-water-in-a-glass.wav in Resources */,
 				48443EC0309CE41700D5B5C7 /* police-siren-us-free.wav in Resources */,
 				48443EC1309CE41700D5B5C7 /* clown-horn-at-circus-free.wav in Resources */,
 				48443EC2309CE41700D5B5C7 /* explosion-in-battle-free.wav in Resources */,
 				48443ECC309D0B6600D5B5C7 /* Launch Screen.storyboard in Resources */,
-				48443EC3309CE41700D5B5C7 /* ahh-male-free.mp3 in Resources */,
 				48443EC4309CE41700D5B5C7 /* fart-cartoon-fail-blow-free.wav in Resources */,
-				48443EC5309CE41700D5B5C7 /* burp-nice-free.mp3 in Resources */,
-				48443EC6309CE41700D5B5C7 /* fart-light-raspy-free.mp3 in Resources */,
 				48443EC7309CE41700D5B5C7 /* laugh-cartoon-voice-free.wav in Resources */,
-				4857FC7C309DD8D200535633 /* lick.mp3 in Resources */,
-				4857FC7D309DD8D200535633 /* whistle-police.mp3 in Resources */,
-				4857FC7E309DD8D200535633 /* hiccup-male-free.mp3 in Resources */,
-				4857FC7F309DD8D200535633 /* laugh-funny-men.mp3 in Resources */,
-				4857FC80309DD8D200535633 /* horn-air.mp3 in Resources */,
-				4857FC81309DD8D200535633 /* funny-putri-lucu.mp3 in Resources */,
-				4857FC82309DD8D200535633 /* cough-women.mp3 in Resources */,
-				4857FC83309DD8D200535633 /* sneeze-teen-girl.mp3 in Resources */,
-				4857FC84309DD8D200535633 /* yawn-boaring-man.mp3 in Resources */,
-				4857FC85309DD8D200535633 /* cow-mooing.mp3 in Resources */,
-				4857FC86309DD8D200535633 /* pop-bubble.mp3 in Resources */,
-				4857FC87309DD8D200535633 /* snore-two-times.mp3 in Resources */,
-				4857FC88309DD8D200535633 /* fart-funny-free.mp3 in Resources */,
-				4857FC89309DD8D200535633 /* scream-man-in-pain-free.mp3 in Resources */,
-				4857FC8A309DD8D200535633 /* whistle.mp3 in Resources */,
-				4857FC8B309DD8D200535633 /* snore-man-deep.mp3 in Resources */,
-				4857FC8C309DD8D200535633 /* ahh-girl-free.mp3 in Resources */,
-				4857FC8D309DD8D200535633 /* damn-it.mp3 in Resources */,
-				4857FC8E309DD8D200535633 /* oh-shit.mp3 in Resources */,
-				4857FC8F309DD8D200535633 /* gaming-alert.mp3 in Resources */,
-				4857FC90309DD8D200535633 /* burp-man-gross.mp3 in Resources */,
-				4874E8F330B8AC7500B757E1 /* doorbell-vintage.m4a in Resources */,
-				4857FC91309DD8D200535633 /* laugh-sooo-funny.mp3 in Resources */,
-				4857FC92309DD8D200535633 /* yawn-long-free.mp3 in Resources */,
-				4857FC93309DD8D200535633 /* stomach-growl.mp3 in Resources */,
-				4857FC94309DD8D200535633 /* sneeze-girl-twice.mp3 in Resources */,
-				4857FC95309DD8D200535633 /* ring-telephone.mp3 in Resources */,
-				4857FC96309DD8D200535633 /* brush-teeth.mp3 in Resources */,
-				4857FC97309DD8D200535633 /* cough-man.mp3 in Resources */,
-				4857FC98309DD8D200535633 /* funny-minion.mp3 in Resources */,
-				4857FC99309DD8D200535633 /* horn-cargo-ship.mp3 in Resources */,
-				4857FC9A309DD8D200535633 /* burp-deeper.mp3 in Resources */,
-				4857FC9B309DD8D200535633 /* laugh-mischievous.mp3 in Resources */,
-				4857FC9C309DD8D200535633 /* woooooaah-free.mp3 in Resources */,
-				4857FC9D309DD8D200535633 /* snore-man-free.mp3 in Resources */,
-				4857FC9E309DD8D200535633 /* fart-loud.mp3 in Resources */,
-				4857FC9F309DD8D200535633 /* sneeze-loud-free.mp3 in Resources */,
-				4857FCA0309DD8D200535633 /* pop.mp3 in Resources */,
-				4857FCA1309DD8D200535633 /* ring-rotary-phone.mp3 in Resources */,
-				4857FCA2309DD8D200535633 /* snore-man-funny.mp3 in Resources */,
-				4857FCA3309DD8D200535633 /* funny-fail.mp3 in Resources */,
-				4857FCA4309DD8D200535633 /* gargle-then-spit.mp3 in Resources */,
-				4857FCA5309DD8D200535633 /* stomach-growl-cartoon.mp3 in Resources */,
-				4857FCA6309DD8D200535633 /* pop-wow.mp3 in Resources */,
-				4857FCA7309DD8D200535633 /* ring-cellphone.mp3 in Resources */,
-				4857FCA8309DD8D200535633 /* ahh-girl-nonstop.mp3 in Resources */,
-				4857FCA9309DD8D200535633 /* cough-man-deep.mp3 in Resources */,
-				4857FCAA309DD8D200535633 /* yawn-male.mp3 in Resources */,
-				4857FCAB309DD8D200535633 /* laugh-girl-soft-free.mp3 in Resources */,
-				4857FCAC309DD8D200535633 /* pig-grunt.mp3 in Resources */,
-				4857FCAD309DD8D200535633 /* coughy-angry-women.mp3 in Resources */,
-				4857FCAE309DD8D200535633 /* duck-quack.mp3 in Resources */,
-				4857FCAF309DD8D200535633 /* scream-shock.mp3 in Resources */,
-				4857FCB0309DD8D200535633 /* cough-sickness-free.mp3 in Resources */,
-				485916A630A706EC00A5B0D1 /* ahh-screaming-girl-long.mp3 in Resources */,
-				4857FCB1309DD8D200535633 /* burp-girl-free.mp3 in Resources */,
-				4857FCB2309DD8D200535633 /* horn-vintage-car.mp3 in Resources */,
-				4857FCB3309DD8D200535633 /* brush-teeth-tongue-cleaning.mp3 in Resources */,
-				4857FCB4309DD8D200535633 /* laugh-evil-free.mp3 in Resources */,
-				4857FCB5309DD8D200535633 /* laugh-witch.mp3 in Resources */,
-				4857FCB6309DD8D200535633 /* lick-lolipop.mp3 in Resources */,
-				4857FCB7309DD8D200535633 /* fart-wet-free.mp3 in Resources */,
-				4857FCB8309DD8D200535633 /* burp-women.mp3 in Resources */,
-				4857FCB9309DD8D200535633 /* horn-car-free.mp3 in Resources */,
-				4857FCBA309DD8D200535633 /* gargle-water-throat.mp3 in Resources */,
-				4857FCBB309DD8D200535633 /* snore-man-blowing-free.mp3 in Resources */,
-				4857FCBC309DD8D200535633 /* cough-vomit.mp3 in Resources */,
 				48443EC8309CE41700D5B5C7 /* cat-cartoon-kitty-meow-free.wav in Resources */,
-				48443E96309C598900D5B5C7 /* ahhh-male.mp3 in Resources */,
-				48443E97309C598900D5B5C7 /* woo-teenage-girl-say.mp3 in Resources */,
 				4857FC36309DD8AE00535633 /* sneeze-sick-man-free.wav in Resources */,
-				4857FC37309DD8AE00535633 /* woo-community-free.mp3 in Resources */,
 				4857FC38309DD8AE00535633 /* yawn-man-heavily-free.wav in Resources */,
 				4857FC39309DD8AE00535633 /* water-sip-free.wav in Resources */,
 				4857FC3A309DD8AE00535633 /* pouring-water-free.wav in Resources */,
 				48443E99309C598900D5B5C7 /* water-bubble.wav in Resources */,
-				48443ECA309CEBF100D5B5C7 /* drink-slurp-free.mp3 in Resources */,
+				48B2004030C7E0C300D00EC6 /* laugh-sooo-funny.wav in Resources */,
+				48B2004130C7E0C300D00EC6 /* ahh-girl-nonstop.wav in Resources */,
+				48B2004230C7E0C300D00EC6 /* doorbell-free.wav in Resources */,
+				48B2004330C7E0C300D00EC6 /* ghostly-wail-free.wav in Resources */,
+				48B2004430C7E0C300D00EC6 /* funny-putri-lucu.wav in Resources */,
+				48B2004530C7E0C300D00EC6 /* burp-nice-free.wav in Resources */,
+				48B2004630C7E0C300D00EC6 /* ghost-creepy-ghost-free.wav in Resources */,
+				48B2004730C7E0C300D00EC6 /* horn-cargo-ship.wav in Resources */,
+				48B2004830C7E0C300D00EC6 /* oh-shit.wav in Resources */,
+				48B2004930C7E0C300D00EC6 /* brush-teeth-tongue-cleaning.wav in Resources */,
+				48B2004A30C7E0C300D00EC6 /* ahh-male-free.wav in Resources */,
+				48B2004B30C7E0C300D00EC6 /* pop.wav in Resources */,
+				48B2004C30C7E0C300D00EC6 /* fart-funny-free.wav in Resources */,
+				48B2004D30C7E0C300D00EC6 /* doorbell-electronic-free.wav in Resources */,
+				48B2004E30C7E0C300D00EC6 /* pop-bubble.wav in Resources */,
+				4857ECE230C9039E001F0197 /* cock-rooster-cry.wav in Resources */,
+				4857ECE330C9039E001F0197 /* dog-barking-distant.wav in Resources */,
+				4857ECE430C9039E001F0197 /* cock-free.wav in Resources */,
+				4857ECE530C9039E001F0197 /* cock-wings-of-freedom.wav in Resources */,
+				4857ECE630C9039E001F0197 /* dog-bark-angry.wav in Resources */,
+				4857ECE730C9039E001F0197 /* dog-bark-free.wav in Resources */,
+				4857ECE830C9039E001F0197 /* glass-shattering.wav in Resources */,
+				4857ECE930C9039E001F0197 /* duck-quacking.wav in Resources */,
+				4857ECEA30C9039E001F0197 /* glass-blast.wav in Resources */,
+				4857ECEB30C9039E001F0197 /* glass-breaking-free.wav in Resources */,
+				4857ECEC30C9039E001F0197 /* glass-break.wav in Resources */,
+				4857ECED30C9039E001F0197 /* dog-bark-twice.wav in Resources */,
+				4857ECEE30C9039E001F0197 /* duck-quack-free.wav in Resources */,
+				48B2004F30C7E0C300D00EC6 /* snore-man-blowing-free.wav in Resources */,
+				48B2005030C7E0C300D00EC6 /* pop-wow.wav in Resources */,
+				48B2005130C7E0C300D00EC6 /* snore-man-deep.wav in Resources */,
+				48B2005230C7E0C300D00EC6 /* yawn-boaring-man.wav in Resources */,
+				48B2005330C7E0C300D00EC6 /* coughy-angry-women.wav in Resources */,
+				48B2005430C7E0C300D00EC6 /* duck-quack.wav in Resources */,
+				48B2005530C7E0C300D00EC6 /* hiccup-male-free.wav in Resources */,
+				48B2005630C7E0C300D00EC6 /* happy-birthday-to-you-female-free.wav in Resources */,
+				48B2005730C7E0C300D00EC6 /* burp.wav in Resources */,
+				48B2005830C7E0C300D00EC6 /* laugh-mischievous.wav in Resources */,
+				48B2005930C7E0C300D00EC6 /* laugh-witch.wav in Resources */,
+				48B2005A30C7E0C300D00EC6 /* sneeze-girl-twice.wav in Resources */,
+				48B2005B30C7E0C300D00EC6 /* snore-man-funny.wav in Resources */,
+				48B2005C30C7E0C300D00EC6 /* stomach-growl-cartoon.wav in Resources */,
+				48B2005D30C7E0C300D00EC6 /* woooooaah-free.wav in Resources */,
+				48B2005E30C7E0C300D00EC6 /* lick-lolipop.wav in Resources */,
+				48B2005F30C7E0C300D00EC6 /* yawn-long-free.wav in Resources */,
+				48B2006030C7E0C300D00EC6 /* cough-vomit.wav in Resources */,
+				48B2006130C7E0C300D00EC6 /* cough-man-deep.wav in Resources */,
+				48B2006230C7E0C300D00EC6 /* horn-vintage-car.wav in Resources */,
+				48B2006330C7E0C300D00EC6 /* fart-loud.wav in Resources */,
+				48B2006430C7E0C300D00EC6 /* ahh-screaming-girl-long.wav in Resources */,
+				48B2006530C7E0C300D00EC6 /* laugh-funny-men.wav in Resources */,
+				48B2006630C7E0C300D00EC6 /* pig-grunt.wav in Resources */,
+				48B2006730C7E0C300D00EC6 /* drink-slurp-free.wav in Resources */,
+				48B2006830C7E0C300D00EC6 /* woo-community-free.wav in Resources */,
+				48B2006930C7E0C300D00EC6 /* fart-wet-free.wav in Resources */,
+				48B2006A30C7E0C300D00EC6 /* fart-light-raspy-free.wav in Resources */,
+				48B2006B30C7E0C300D00EC6 /* ahhh-male.wav in Resources */,
+				48B2006C30C7E0C300D00EC6 /* burp-man-gross.wav in Resources */,
+				48B2006D30C7E0C300D00EC6 /* snore-two-times.wav in Resources */,
+				48B2006E30C7E0C300D00EC6 /* yawn-male.wav in Resources */,
+				48B2006F30C7E0C300D00EC6 /* ring-telephone.wav in Resources */,
+				48B2007030C7E0C300D00EC6 /* cough-sickness-free.wav in Resources */,
+				48B2007130C7E0C300D00EC6 /* funny-fail.wav in Resources */,
+				48B2007230C7E0C300D00EC6 /* sneeze-loud-free.wav in Resources */,
+				48B2007330C7E0C300D00EC6 /* laugh-girl-soft-free.wav in Resources */,
+				48B2007430C7E0C300D00EC6 /* scream-man-in-pain-free.wav in Resources */,
+				48B2007530C7E0C300D00EC6 /* ring-cellphone.wav in Resources */,
+				48B2007630C7E0C300D00EC6 /* ghost-scary-scream.wav in Resources */,
+				48B2007730C7E0C300D00EC6 /* ghost-halloween.wav in Resources */,
+				48B2007830C7E0C300D00EC6 /* burp-fast.wav in Resources */,
+				48B2007930C7E0C300D00EC6 /* scream-shock.wav in Resources */,
+				48B2007A30C7E0C300D00EC6 /* sneeze-teen-girl.wav in Resources */,
+				48B2007B30C7E0C300D00EC6 /* burp-deeper.wav in Resources */,
+				48B2007C30C7E0C300D00EC6 /* burp-girl-free.wav in Resources */,
+				48B2007D30C7E0C300D00EC6 /* ghost-screaming.wav in Resources */,
+				48B2007E30C7E0C300D00EC6 /* laugh-evil-free.wav in Resources */,
+				48B2007F30C7E0C300D00EC6 /* horn-car-free.wav in Resources */,
+				48B2008030C7E0C300D00EC6 /* lick.wav in Resources */,
+				48B2008130C7E0C300D00EC6 /* snore-man-free.wav in Resources */,
+				48B2008230C7E0C300D00EC6 /* doorbell-vintage.wav in Resources */,
+				48B2008330C7E0C300D00EC6 /* doorbell-ding-dong.wav in Resources */,
+				48B2008430C7E0C300D00EC6 /* woo-teenage-girl-say.wav in Resources */,
+				48B2008530C7E0C300D00EC6 /* ahh-girl-free.wav in Resources */,
+				48B2008630C7E0C300D00EC6 /* cow-mooing.wav in Resources */,
+				48B2008730C7E0C300D00EC6 /* gargle-then-spit.wav in Resources */,
+				48B2008830C7E0C300D00EC6 /* happy-birthday-guitar.wav in Resources */,
+				48B2008930C7E0C300D00EC6 /* ring-rotary-phone.wav in Resources */,
+				48B2008A30C7E0C300D00EC6 /* burp-women.wav in Resources */,
+				48B2008B30C7E0C300D00EC6 /* happy-birthday-ukulel.wav in Resources */,
+				48B2008C30C7E0C300D00EC6 /* whistle.wav in Resources */,
+				48B2008D30C7E0C300D00EC6 /* stomach-growl.wav in Resources */,
+				48B2008E30C7E0C300D00EC6 /* whistle-police.wav in Resources */,
+				48B2008F30C7E0C300D00EC6 /* gargle-water-throat.wav in Resources */,
+				48B2009030C7E0C300D00EC6 /* horn-air.wav in Resources */,
+				48B2009130C7E0C300D00EC6 /* gaming-alert.wav in Resources */,
+				48B2009230C7E0C300D00EC6 /* cough-women.wav in Resources */,
+				48B2009330C7E0C300D00EC6 /* funny-minion.wav in Resources */,
+				48B2009430C7E0C300D00EC6 /* cough-man.wav in Resources */,
+				48B2009530C7E0C300D00EC6 /* brush-teeth.wav in Resources */,
+				48B2009630C7E0C300D00EC6 /* damn-it.wav in Resources */,
+				48B2009730C7E0C300D00EC6 /* fart-in-concert-hall.wav in Resources */,
+				48B2009830C7E0C300D00EC6 /* cat-meow.wav in Resources */,
 				48443E9A309C598900D5B5C7 /* pouring-soda-in-a-glass.wav in Resources */,
 				480C980830ADA0E6007343BC /* iSounds Prank.storekit in Resources */,
 				48443E9B309C598900D5B5C7 /* golf-ball-bouncing.wav in Resources */,
 				48443E9E309C598900D5B5C7 /* water-bathroom-sink-running.wav in Resources */,
 				48443E9F309C598900D5B5C7 /* yawn-man-stretches.wav in Resources */,
-				48443EA5309C598900D5B5C7 /* burp.mp3 in Resources */,
-				48443EA6309C598900D5B5C7 /* cat-meow.mp3 in Resources */,
 				48443EA9309C598900D5B5C7 /* sneeze-young-woman.wav in Resources */,
 				48443EAA309C598900D5B5C7 /* laugh-crowd.wav in Resources */,
 				48443EAB309C598900D5B5C7 /* saying-no-no-no-cartoon-girl.wav in Resources */,
-				48443EAC309C598900D5B5C7 /* fart-in-concert-hall.mp3 in Resources */,
-				48443EAE309C598900D5B5C7 /* burp-fast.mp3 in Resources */,
 				48443EAF309C598900D5B5C7 /* sneeze-little-baby.wav in Resources */,
 			);
 		};
@@ -731,6 +783,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = iSounds/iSounds.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -749,12 +802,12 @@
 				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.2;
+				MARKETING_VERSION = 1.0.3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.sulo.iSounds;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -773,6 +826,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = iSounds/iSounds.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -791,12 +845,12 @@
 				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.2;
+				MARKETING_VERSION = 1.0.3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.sulo.iSounds;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";

@@ -11,6 +11,8 @@ import GoogleMobileAds
 @main
 struct FunSoundsApp: App {
     @Environment(\.scenePhase) private var scenePhase
+    // Handles sound timer notifications, including taps that launch the app.
+    @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     
     init() {
         // Initialize the Google Mobile Ads SDK
@@ -21,6 +23,7 @@ struct FunSoundsApp: App {
         WindowGroup {
             ContentView()
                 .onChange(of: scenePhase) { _, newPhase in
+                    SoundTimerManager.shared.scenePhaseChanged(to: newPhase)
                     if newPhase == .active {
                         Task {
                             await ProManager.shared.updatePurchasedStatus()
