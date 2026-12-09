@@ -4,5 +4,11 @@
 <dict>
 	<key>GADApplicationIdentifier</key>
 	<string>ca-app-pub-4176454856084667~8750745568</string>
+	<key>NSAlarmKitUsageDescription</key>
+	<string>iSounds uses alarms to loop your chosen sound when a timer ends, even if the app is closed.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+	</array>
 </dict>
 </plist>

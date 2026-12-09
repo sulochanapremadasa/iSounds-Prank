@@ -49,8 +49,13 @@ struct RecordFlowView: View {
             viewModel.finishedVideoURL = nil
             path.append(.preview(url))
         }
+        .onAppear {
+            // A sound timer finishing now is held back so it doesn't play into the recording.
+            SoundTimerManager.shared.isRecordingFlowActive = true
+        }
         .onDisappear {
             viewModel.suspend()
+            SoundTimerManager.shared.isRecordingFlowActive = false
         }
     }
 }

@@ -8,13 +8,18 @@
 import Foundation
 import AVFoundation
 import Combine
+import MediaPlayer
 
 class SoundsViewModel: NSObject, ObservableObject, AVAudioPlayerDelegate {
     @Published private(set) var sounds: [SoundItem] = []
     @Published var currentlyPlayingID: UUID? = nil
     @Published var searchText: String = ""
+    /// Whether the current clip repeats until stopped (set by Loop timers).
+    @Published private(set) var isLooping = false
     
     private var player: AVAudioPlayer?
+    /// Last clip started, so the Lock Screen play button can replay it.
+    private var lastPlayed: (item: SoundItem, loops: Bool)?
     
     var filteredSounds: [SoundItem] {
         if searchText.isEmpty {
@@ -27,6 +32,7 @@ class SoundsViewModel: NSObject, ObservableObject, AVAudioPlayerDelegate {
     override init() {
         super.init()
         loadSoundsFromBundle()
+        configureRemoteCommands()
     }
 
     private func loadSoundsFromBundle() {
@@ -112,15 +118,25 @@ class SoundsViewModel: NSObject, ObservableObject, AVAudioPlayerDelegate {
     func togglePlay(for item: SoundItem) {
         // If the same item is already playing, stop it and reset state
         if currentlyPlayingID == item.id {
-            player?.stop()
-            currentlyPlayingID = nil
+            stopPlayback()
             return
         }
+        startPlayback(for: item)
+    }
+
+    /// Starts `item` from the beginning, replacing anything already playing.
+    /// - Parameter loops: Repeats the clip until `stopPlayback()` is called.
+    /// - Returns: `false` when the audio file is missing or can't be played.
+    @discardableResult
+    func startPlayback(for item: SoundItem, loops: Bool = false) -> Bool {
+        player?.stop()
 
         // Try finding the file in the Sounds folder subdirectory first, then root bundle
         guard let url = item.fileURL else {
             print("Could not find audio file path for: \(item.filename).\(item.fileExtension)")
-            return
+            currentlyPlayingID = nil
+            isLooping = false
+            return false
         }
 
         do {
@@ -129,10 +145,18 @@ class SoundsViewModel: NSObject, ObservableObject, AVAudioPlayerDelegate {
 
             player = try AVAudioPlayer(contentsOf: url)
             player?.delegate = self // Set delegate to track when playback finishes
+            player?.numberOfLoops = loops ? -1 : 0
             player?.play()
             currentlyPlayingID = item.id
+            isLooping = loops
+            lastPlayed = (item, loops)
+            updateNowPlaying(for: item)
+            return true
         } catch {
             print("Playback failed: \(error.localizedDescription)")
+            currentlyPlayingID = nil
+            isLooping = false
+            return false
         }
     }
 
@@ -140,6 +164,67 @@ class SoundsViewModel: NSObject, ObservableObject, AVAudioPlayerDelegate {
     func stopPlayback() {
         player?.stop()
         currentlyPlayingID = nil
+        isLooping = false
+        updateNowPlaying(for: nil)
+    }
+
+    /// Looks up a clip by the identity stored with timers and notifications.
+    func sound(forKey key: String) -> SoundItem? {
+        sounds.first { $0.stableKey == key }
+    }
+
+    /// The clip that is playing right now, if any.
+    var currentlyPlayingSound: SoundItem? {
+        guard let currentlyPlayingID else { return nil }
+        return sounds.first { $0.id == currentlyPlayingID }
+    }
+
+    // MARK: - Lock Screen controls
+
+    /// Lets the user stop (or replay) the clip from the Lock Screen and Control Center,
+    /// which matters once a looped clip keeps playing in the background.
+    private func configureRemoteCommands() {
+        let center = MPRemoteCommandCenter.shared()
+        center.pauseCommand.addTarget { [weak self] _ in
+            self?.stopPlayback()
+            return .success
+        }
+        center.stopCommand.addTarget { [weak self] _ in
+            self?.stopPlayback()
+            return .success
+        }
+        center.togglePlayPauseCommand.addTarget { [weak self] _ in
+            guard let self else { return .commandFailed }
+            if self.currentlyPlayingID != nil {
+                self.stopPlayback()
+            } else if let lastPlayed = self.lastPlayed {
+                self.startPlayback(for: lastPlayed.item, loops: lastPlayed.loops)
+            }
+            return .success
+        }
+        center.playCommand.addTarget { [weak self] _ in
+            guard let self, let lastPlayed = self.lastPlayed else { return .commandFailed }
+            self.startPlayback(for: lastPlayed.item, loops: lastPlayed.loops)
+            return .success
+        }
+        // The app only plays short clips, so seeking and skipping aren't offered.
+        center.nextTrackCommand.isEnabled = false
+        center.previousTrackCommand.isEnabled = false
+        center.changePlaybackPositionCommand.isEnabled = false
+    }
+
+    private func updateNowPlaying(for item: SoundItem?) {
+        guard let item, let player else {
+            MPNowPlayingInfoCenter.default().nowPlayingInfo = nil
+            return
+        }
+        MPNowPlayingInfoCenter.default().nowPlayingInfo = [
+            MPMediaItemPropertyTitle: item.name,
+            MPMediaItemPropertyArtist: "iSounds",
+            MPMediaItemPropertyPlaybackDuration: player.duration,
+            MPNowPlayingInfoPropertyElapsedPlaybackTime: player.currentTime,
+            MPNowPlayingInfoPropertyPlaybackRate: 1.0
+        ]
     }
 
     // MARK: - AVAudioPlayerDelegate
@@ -147,7 +232,11 @@ class SoundsViewModel: NSObject, ObservableObject, AVAudioPlayerDelegate {
     // Automatically called by iOS when the audio clip finishes playing to the end
     func audioPlayerDidFinishPlaying(_ player: AVAudioPlayer, successfully flag: Bool) {
         DispatchQueue.main.async {
+            // Ignore a player that was already replaced by a newer clip.
+            guard player === self.player else { return }
             self.currentlyPlayingID = nil
+            self.isLooping = false
+            self.updateNowPlaying(for: nil)
         }
     }
 }
